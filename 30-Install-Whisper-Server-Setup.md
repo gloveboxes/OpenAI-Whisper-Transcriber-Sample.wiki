@@ -1,13 +1,18 @@
 # Whisper transcriber server installation
 
-This document covers installing the Whisper transcriber server on Windows Subsystem for Linux (WSL), Windows, macOS, and Linux.
+The ideal and most performant configuration for running the OpenAI Whisper sample is with Windows with WSL 2 and an NVidia GPU or a Linux desktop system with an NVidia GPU.
 
-## Windows WSL with an NVida GPU
+You can also run the Whisper transcriber server on Windows, macOS or Linux systems [without an NVidia GPU](#systems-without-an-nvidia-gpu). Performance will be slower but more than acceptable when using smaller Whisper models.
 
-The recommended configuration for running the OpenAI Whisper sample on Windows is with WSL 2 and an NVidia GPU. This configuration is a popular desktop configuration and provides the best performance.:
+## WSL with an NVida GPU
 
-1. An NVidia GPU with 10 to 12 GB of VRAM. But you can run smaller Whisper models on GPUs with less VRAM.
+The recommended configuration for running the OpenAI Whisper sample on Windows is with WSL 2 and an NVidia GPU. This configuration is a popular configuration and provides the best performance.
+
+Ideally your system should have:
+
 1. Windows 11 with WSL 2 and Ubuntu 20.04 LTS.
+1. A modern CPU with 16 GB of RAM. Note, the OpenAI Whisper sample is not CPU intensive.
+1. An NVidia GPU with 10 to 12 GB of VRAM. But you can run smaller Whisper models on GPUs with less VRAM.
 
 ### Install WSL 2
 
@@ -102,7 +107,7 @@ The recommended configuration for running the OpenAI Whisper sample on Linux is:
 
 You can also run the Whisper Transcriber Service on systems without an NVidia GPU, it'll just be slower.
 
-From limited testing, the `tiny` and `small` models ran with acceptable performance on Windows and a MacBook M2 Air with 24 GB of RAM, but 16 GB of RAM would be fine.
+From limited testing, the `tiny` and `small` models ran with acceptable performance on Windows 11 and on a MacBook M2 Air with 24 GB of RAM, but 16 GB of RAM would be fine.
 
 ### Install required Python libraries:
 
