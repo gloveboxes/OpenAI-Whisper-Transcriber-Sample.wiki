@@ -103,6 +103,14 @@ The recommended configuration for running the OpenAI Whisper sample on Linux is:
     python3 server.py --model large
     ```
 
+Make a note of the IP addresses and the port number the server starts on. For example:
+
+```text
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5500
+ * Running on http://192.168.1.83:5500
+```
+
 ## Systems without an NVidia GPU
 
 You can also run the Whisper Transcriber Service on systems without an NVidia GPU, it'll just be slower.
@@ -111,9 +119,9 @@ From limited testing, the `tiny` and `small` models ran with acceptable performa
 
 ### Install required Python libraries:
 
-| Windows                                                                                                            | macOS                                                                                       | Linux                                                                                            |
+| WSL                                                                                                            | macOS                                                                                       | Linux                                                                                            |
 |--------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|
-| Install the latest version of [Python](https://www.python.org/downloads/). At the time of writing, version 3.11.3. | macOS ships with Python 3.9.6.                                                              | Ubuntu ships with Python, but you will need to install pip3 `sudo apt install python3-pip`       |
+| Ubuntu ships with Python, but you will need to install pip3 `sudo apt install python3-pip`  | macOS ships with Python 3.9.6.                                                              | Ubuntu ships with Python, but you will need to install pip3 `sudo apt install python3-pip`       |
 | Install the requires Python libraries: `pip3 install openai-whisper flask requests chardet`                        | Install the requires Python libraries: `pip3 install openai-whisper flask requests chardet` | Install the requires Python libraries: `sudo pip3 install openai-whisper flask requests chardet` |
 
 ### Install FFmpeg on Windows
