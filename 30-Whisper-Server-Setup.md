@@ -2,7 +2,7 @@
 
 This document covers installing the Whisper transcriber server on Windows, macOS, and Linux.
 
-## Installing on Windows with an NVida GPU
+## Windows with an NVida GPU
 
 The recommended configuration for running the OpenAI Whisper sample on Windows is:
 
@@ -54,19 +54,16 @@ Follow these instructions to install the Whisper Service on WSL.
     python3 server.py --model large
     ```
 
-## A system without an NVidia GPU
+## Windows without an NVidia GPU
 
 You can also run the Whisper Transcriber Service in Windows or macOS without an NVidia GPU, it'll just be slower.
 
 From limited testing, the `tiny`, `small`, and `medium` models ran with acceptable performance on Windows and a MacBook M2 Air with 24 GB of RAM, but 16 GB of RAM would be fine.
 
-Install Python and FFmpeg.
+Install required Python libraries:
 
-| Windows                                                                                    | macOS                                                                                      |
-| ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ |
-| Install the latest version of Python. At the time of writing, version 3.11.3.              | At the time of writing, macOS Ventura ships with Python 3.9.6                              |
-| Install the required Python libraries `pip3 install openai-whisper flask requests chardet` | Install the required Python libraries `pip3 install openai-whisper flask requests chardet` |
-
+1. Install the latest version of [Python](https://www.python.org/downloads/). At the time of writing, version 3.11.3.              
+2. Install the required Python libraries `pip3 install openai-whisper flask requests chardet`
 
 ### Install FFmpeg on Windows
 
@@ -79,13 +76,7 @@ Install Python and FFmpeg.
     ffmpeg -version
     ```
 
-### Install FFmpeg on macOS
-
-1. Install [Homebrew](https://docs.brew.sh/Installation).
-2. Install FFmpeg: `brew install ffmpeg`.
-
-
-## Installing on Linux (Ubuntu) with an NVidia GPU
+## Linux (Ubuntu) with an NVidia GPU
 
 The recommended configuration for running the OpenAI Whisper sample on Linux is:
 
@@ -128,3 +119,20 @@ The recommended configuration for running the OpenAI Whisper sample on Linux is:
     ```bash
     python3 server.py --model large
     ```
+
+## macOS on Intel or Apple Silicon
+
+You can also run the Whisper Transcriber Service on macOS without an NVidia GPU, it'll just be slower.
+
+From limited testing, the `tiny` and `small` Whisper models run with acceptable performance on a MacBook M2 Air with 24 GB of RAM, but 16 GB of RAM should be fine.
+
+### Install Python libraries on macOS
+
+At the time of writing, macOS Ventura ships with Python 3.9.6 and you can use this version of Python.
+
+1. Install the required Python libraries `pip3 install openai-whisper flask requests chardet`
+
+### Install FFmpeg on macOS
+
+1. Install [Homebrew](https://docs.brew.sh/Installation).
+2. Install FFmpeg: `brew install ffmpeg`.
