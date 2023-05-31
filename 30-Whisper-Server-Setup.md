@@ -2,7 +2,7 @@
 
 This document covers installing the Whisper transcriber server on Windows, macOS, and Linux.
 
-## Installing on Windows
+## Installing on Windows with an NVida GPU
 
 The recommended configuration for running the OpenAI Whisper sample on Windows is:
 
@@ -16,7 +16,7 @@ From limited testing, the OpenAI Whisper sample runs consistently faster on WSL 
 1. Ensure you have installed the latest Windows NVidia drivers for your GPU. All GPU drivers are installed in Windows. WSL includes a GPU driver that allows WSL to access the GPU, so don't install the NVidia drivers in WSL.
 2. Follow the instructions to [install WSL](https://learn.microsoft.com/en-us/windows/wsl/install). This sample was tested with Ubuntu 20.04 LTS.
 
-### A system with an NVidia GPU
+### Install software dependencies
 
 Follow these instructions to install the Whisper Service on WSL.
 
