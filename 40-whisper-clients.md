@@ -23,11 +23,33 @@ You can install the Whisper Transcriber Web app on Windows, macOS, and Linux. No
 | Windows                                                                                                            | macOS                                                                                       | Linux                                                                                            |
 |--------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|
 | Install the latest version of [Python](https://www.python.org/downloads/). At the time of writing, version 3.11.3. | macOS ships with Python 3.9.6.                                                              | Ubuntu ships with Python, but you will need to install pip3 `sudo apt install python3-pip`       |
-| Install the requires Python libraries: `pip3 install openai-whisper flask requests chardet`                        | Install the requires Python libraries: `pip3 install openai-whisper flask requests chardet` | Install the requires Python libraries: `sudo pip3 install openai-whisper flask requests chardet` |
+| Install the requires Python libraries: `pip3 install requests`                        | Install the requires Python libraries: `pip3 install requests` | Install the requires Python libraries: `sudo pip3 install requests` |
+
+### Start the Whisper Web App
+
+1. From a command prompt, clone the Whisper Transcriber Service Sample repository.
+
+   ```bash
+   git clone https://github.com/gloveboxes/OpenAI-Whisper-Transcriber-Sample.git
+   ```
+
+1. Navigate to the `client` folder.
+
+   ```bash
+   cd OpenAI-Whisper-Transcriber-Sample/client
+   ```
+
+1. Run the following command to start the Whisper Transcriber Web app.
+
+   ```bash
+    python3 whisper_web.py
+    ```
+
+1. Open a web browser and navigate to `http://localhost:5500/` or from a different computer, navigate to `http://<HOST ADDRESS>:5500/`.
+
+   ![](media/openai_whisper_web.png)
 
 
-
-### On Linux
 
 ## Whisper Transcriber Client app
 
