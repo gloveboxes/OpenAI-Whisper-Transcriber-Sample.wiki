@@ -10,7 +10,7 @@ The following section describes how to install the Whisper Transcriber Client ap
 
 If you are running the Whisper Transcriber Service on Windows WSL and you want to access the Whisper Transcriber Service from a different computer, then you also need to run the [proxy app](#proxy-app-for-windows-wsl) as the Whisper Transcriber Service REST API is not accessible from outside the Windows WSL environment.
 
-## Whisper Transcriber Web app
+## The Web app
 
 On the same computer as the Whisper Transcriber Service, you can run the Whisper Transcriber Web app.
 
@@ -25,7 +25,7 @@ You can install the Whisper Transcriber Web app on Windows, macOS, and Linux. No
 | Install the latest version of [Python](https://www.python.org/downloads/). At the time of writing, version 3.11.3. | macOS ships with Python 3.9.6.                                                              | Ubuntu ships with Python, but you will need to install pip3 `sudo apt install python3-pip`       |
 | Install the requires Python libraries: `pip3 install requests`                        | Install the requires Python libraries: `pip3 install requests` | Install the requires Python libraries: `sudo pip3 install requests` |
 
-### Start the Whisper Web App
+### Start the Web App
 
 1. From a command prompt, clone the Whisper Transcriber Service Sample repository.
 
@@ -50,8 +50,7 @@ You can install the Whisper Transcriber Web app on Windows, macOS, and Linux. No
    ![](media/openai_whisper_web.png)
 
 
-
-## Whisper Transcriber Client app
+## The GUI app
 
 1. See the `Setup` section of the [OpenAI Whisper Project Description](https://pypi.org/project/openai-whisper/) page.
 1. At the time of writing, May 2023, I used Python 3.11.3 and PyTorch 11.7 and the project worked as expected.
