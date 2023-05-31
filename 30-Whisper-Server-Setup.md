@@ -4,6 +4,8 @@ The ideal and most performant configuration for running the OpenAI Whisper sampl
 
 You can also run the Whisper transcriber server on Windows, macOS or Linux systems [without an NVidia GPU](#systems-without-an-nvidia-gpu). Performance will be slower but more than acceptable when using smaller Whisper models.
 
+![](media/architecture.png)
+
 ## WSL with an NVida GPU
 
 The recommended configuration for running the OpenAI Whisper sample on Windows is with WSL 2 and an NVidia GPU. This configuration is a popular configuration and provides the best performance.

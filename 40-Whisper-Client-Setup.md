@@ -10,6 +10,8 @@ The following section describes how to install the Whisper Transcriber Client ap
 
 If you are running the Whisper Transcriber Service on Windows WSL and you want to access the Whisper Transcriber Service from a different computer, then you also need to run the [proxy app](#proxy-app-for-windows-wsl) as the Whisper Transcriber Service REST API is not accessible from outside the Windows WSL environment.
 
+![](media/architecture.png)
+
 ## The Web app
 
 On the same computer as the Whisper Transcriber Service, you can run the Whisper Transcriber Web app.
