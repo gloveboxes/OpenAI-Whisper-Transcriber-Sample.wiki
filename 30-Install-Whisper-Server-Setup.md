@@ -11,7 +11,7 @@ The recommended configuration for running the OpenAI Whisper sample on Windows i
 
 ### Install Windows Subsystem for Linux (WSL) 2
 
-From limited testing, the OpenAI Whisper sample runs consistently faster on WSL 2.
+From limited testing, the OpenAI Whisper sample runs consistently faster on WSL 2. If you can't install WSL 2, you can run the sample in Windows, just skip the WSL 2 section.
 
 1. Ensure you have installed the latest Windows NVidia drivers for your GPU. All GPU drivers are installed in Windows. WSL includes a GPU driver that allows WSL to access the GPU, so don't install the NVidia drivers in WSL.
 2. Follow the instructions to [install WSL](https://learn.microsoft.com/en-us/windows/wsl/install). This sample was tested with Ubuntu 20.04 LTS.
@@ -31,7 +31,30 @@ Follow these instructions to install the Whisper Service on WSL.
 
         ![](media/pytorch.png)
 
-### Run the Whisper Transcriber Service on WSL
+
+### Windows without an NVidia GPU
+
+You can also run the Whisper Transcriber Service in Windows or macOS without an NVidia GPU, it'll just be slower.
+
+From limited testing, the `tiny`, `small`, and `medium` models ran with acceptable performance on Windows and a MacBook M2 Air with 24 GB of RAM, but 16 GB of RAM would be fine.
+
+Install required Python libraries:
+
+1. Install the latest version of [Python](https://www.python.org/downloads/). At the time of writing, version 3.11.3.              
+2. Install the required Python libraries `pip3 install openai-whisper flask requests chardet`
+
+### Install FFmpeg on Windows
+
+1. You can download the [latest release](https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-win64-gpl.zip) from [FFmpeg-Builds](https://github.com/BtbN/FFmpeg-Builds/releases).
+2. Unzip the downloaded FFmpeg file, move to your preferred app folder.
+3. From `System Properties`, select `Environment Variables`, and add the path to the FFmpeg bin folder to the path.
+4. Close existing `Terminal` windows, open a new `Terminal` window to load the updated environment path. Run the following command to test the installation of FFmpeg.
+
+    ```bash
+    ffmpeg -version
+    ```
+
+### Run the Whisper Transcriber Service on Windows
 
 1. Clone the Whisper Transcriber Sample to WSL.
 
@@ -54,27 +77,6 @@ Follow these instructions to install the Whisper Service on WSL.
     python3 server.py --model large
     ```
 
-## Windows without an NVidia GPU
-
-You can also run the Whisper Transcriber Service in Windows or macOS without an NVidia GPU, it'll just be slower.
-
-From limited testing, the `tiny`, `small`, and `medium` models ran with acceptable performance on Windows and a MacBook M2 Air with 24 GB of RAM, but 16 GB of RAM would be fine.
-
-Install required Python libraries:
-
-1. Install the latest version of [Python](https://www.python.org/downloads/). At the time of writing, version 3.11.3.              
-2. Install the required Python libraries `pip3 install openai-whisper flask requests chardet`
-
-### Install FFmpeg on Windows
-
-1. You can download the [latest release](https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-win64-gpl.zip) from [FFmpeg-Builds](https://github.com/BtbN/FFmpeg-Builds/releases).
-2. Unzip the downloaded FFmpeg file, move to your preferred app folder.
-3. From `System Properties`, select `Environment Variables`, and add the path to the FFmpeg bin folder to the path.
-4. Close existing `Terminal` windows, open a new `Terminal` window to load the updated environment path. Run the following command to test the installation of FFmpeg.
-
-    ```bash
-    ffmpeg -version
-    ```
 
 ## Linux (Ubuntu) with an NVidia GPU
 
