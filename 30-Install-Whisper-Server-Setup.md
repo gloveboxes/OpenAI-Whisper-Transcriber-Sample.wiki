@@ -80,7 +80,7 @@ The recommended configuration for running the OpenAI Whisper sample on Linux is:
 
     ![](media/pytorch.png)
 
-### Run the Whisper Transcriber Service
+### Start the Whisper Transcriber Service
 
 1. Clone the Whisper Transcriber Sample to WSL.
 
@@ -135,3 +135,18 @@ From limited testing, the `tiny` and `small` models ran with acceptable performa
 ### Install FFmpeg on Linux
 
 1. Install FFmpeg: `sudo apt install ffmpeg`.
+
+### Start the Whisper Transcriber Service
+
+1. Clone the Whisper Transcriber Sample to WSL.
+
+    ```bash
+    git clone https://github.com/gloveboxes/OpenAI-Whisper-Transcriber-Sample.git
+    ```
+
+1. Navigate to the `server` folder.
+1. Run the following command to start the Whisper Transcriber Service. The model defaults to running the `medium` Whisper model. You can change the model using the `--model` or `-m` parameter.
+
+    ```bash
+    python3 server.py --model small
+    ```
