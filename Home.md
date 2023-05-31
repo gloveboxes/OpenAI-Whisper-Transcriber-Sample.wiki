@@ -31,6 +31,6 @@ The solution is divided into two parts:
     1. A GUI client that runs on Windows, macOS, and Linux.
     2. A Web client.
 
-The advantage of this architecture is the model is loaded once by the Whisper service and called multiple times by the Whisper client. 
+The advantage of this architecture is the model is loaded once by the Whisper service, a relatively time consuming process, and called multiple times by the Whisper clients.
 
 ![](media/architecture.png)

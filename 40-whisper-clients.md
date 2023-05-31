@@ -1,10 +1,3 @@
-# Running OpenAI Whisper Sample
-
-This OpenAI Whisper sample loads the Whisper models using a Flask app. The advantage of loading up with Flask is the model is loaded once. Importing the `whisper` library and loading the Whisper model are relatively slow, but once loaded by the Flask app the model can be called multiple times without reloading the `whisper` library and model.
-
-Note, the Flask app is not thread safe, so, you can't send multiple audio files to be transcribed by the Flask server at the same time.
-
-## Windows installation
 
 ### Recommended setup
 
@@ -21,7 +14,7 @@ To run the OpenAI Whisper Client app, you need to install the required Python Li
 
 1. From the command line, navigate to the `client` folder.
 2. Run the following command to install the required Python libraries.
-   
+
    ```bash
    pip3 install -r requirements.txt
    ```
@@ -75,14 +68,7 @@ If you are running in Windows or Linux and you have an NVidia GPU then
 
 ### Install FFmpeg
 
-1. You can download the [latest release](https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-win64-gpl.zip) from [FFmpeg-Builds](https://github.com/BtbN/FFmpeg-Builds/releases).
-2. Unzip the downloaded FFmpeg file, move to your preferred app folder.
-3. From `System Properties`, select `Environment Variables`, and add the path to the FFmpeg bin folder to the path.
-4. Close existing `Terminal` windows, open a new `Terminal` window to load the updated environment path. Run the following command to test the installation of FFmpeg.
 
-    ```bash
-    ffmpeg -version
-    ```
 
 ## Run the OpenAI Whisper Flask Server
 
