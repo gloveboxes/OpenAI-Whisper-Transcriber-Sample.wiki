@@ -104,7 +104,7 @@ You can also run the Whisper Transcriber Service on systems without an NVidia GP
 
 From limited testing, the `tiny` and `small` models ran with acceptable performance on Windows and a MacBook M2 Air with 24 GB of RAM, but 16 GB of RAM would be fine.
 
-Install required Python libraries:
+### Install required Python libraries:
 
 | Windows                                                                                                            | macOS                                                                                       | Linux                                                                                            |
 |--------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|
