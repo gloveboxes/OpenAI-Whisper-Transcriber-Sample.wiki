@@ -80,8 +80,11 @@ apt-get install python-tk
 
 ### Installing Tkinker on macOS
 
+<!-- https://people.csail.mit.edu/hubert/pyaudio/ -->
+
 ```bash
 brew install python-tk
+brew install portaudio
 ```
 
 ## Install the and run the Web Client
