@@ -20,6 +20,7 @@ If you are running the Whisper Transcriber Service on WSL and you want to run th
 
 ### Install the GUI client perquisites
 
+1. Install the [git client](https://git-scm.com/downloads) if it's not already installed.
 1. From a command prompt, clone the Whisper Transcriber Service Sample repository.
 
    ```bash
@@ -66,6 +67,7 @@ On the same computer as the Whisper Transcriber Service, you can run the Whisper
 
 You can install the Whisper Transcriber Web app on Windows, macOS, and Linux. Note, **important**, on Windows, install the web app on Windows, not in WSL.
 
+1. Install the [git client](https://git-scm.com/downloads) if it's not already installed.
 1. From a command prompt, clone the Whisper Transcriber Service Sample repository.
 
    ```bash
@@ -127,6 +129,7 @@ If you are running the Whisper Server in WSL and want to run the Whisper GUI app
 ### Install the Proxy App
 
 1. On the Windows machine that is running the Whisper Transcriber Service, install the latest version of [Python](https://www.python.org/downloads/) on Windows. At the time of writing, version 3.11.3.
+1. Install the [git client](https://git-scm.com/downloads) if it's not already installed.
 1. From a command prompt, clone the Whisper Transcriber Service Sample repository.
 
    ```bash

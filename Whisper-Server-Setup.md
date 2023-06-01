@@ -40,14 +40,15 @@ Follow these instructions to install the software dependencies for the Whisper t
 
 ### Start the Whisper Transcriber Service
 
-1. From a WSL terminal, clone the Whisper Transcriber Sample to the WSL filesystem.
+1. Install the [git client](https://git-scm.com/downloads) if it's not already installed.
+2. From a WSL terminal, clone the Whisper Transcriber Sample to the WSL filesystem.
 
     ```bash
     git clone https://github.com/gloveboxes/OpenAI-Whisper-Transcriber-Sample.git
     ```
 
-1. Navigate to the `server` folder.
-1. Run the following command to start the Whisper Transcriber Service. The model defaults to running the `medium` Whisper model. You can change the model using the `--model` or `-m` parameter.
+3. Navigate to the `server` folder.
+4. Run the following command to start the Whisper Transcriber Service. The model defaults to running the `medium` Whisper model. You can change the model using the `--model` or `-m` parameter.
 
     The following chart is taken from the [OpenAI Whisper Project Description](https://pypi.org/project/openai-whisper/) page and you can use it as a guide to the VRAM requirements for each model.
 
@@ -84,6 +85,7 @@ The recommended configuration for running the OpenAI Whisper sample on Linux is:
 
 ### Start the Whisper Transcriber Service
 
+1. Install the [git client](https://git-scm.com/downloads) if it's not already installed.
 1. Clone the Whisper Transcriber Sample to WSL.
 
     ```bash
@@ -148,6 +150,7 @@ From limited testing, the multilingual and the English-only models for `tiny(.en
 
 ### Start the Whisper Transcriber Service
 
+1. Install the [git client](https://git-scm.com/downloads) if it's not already installed.
 1. Clone the Whisper Transcriber Sample to WSL.
 
     ```bash
