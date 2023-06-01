@@ -38,7 +38,7 @@ If you are running the Whisper Transcriber Service on WSL and you want to run th
 | Windows                                                                                                            | macOS                                                                                       | Linux                                                                                            |
 |--------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|
 | Install the latest version of [Python](https://www.python.org/downloads/). At the time of writing, version 3.11.3. | macOS ships with Python 3.9.6.                                                              | Ubuntu ships with Python, but you will need to install pip3: `sudo apt install python3-pip`       |
-| Install the required Python libraries: `pip3 install -r requirement.txt`                        | Install the required Python libraries: `pip3 install -r requirement.txt`  | Install the required Python libraries: `pip3 install -r requirement.txt`  |
+| Install the required Python libraries: `pip3 install -r requirements.txt`                        | Install the required Python libraries: `pip3 install -r requirements.txt`  | Install the required Python libraries: `pip3 install -r requirements.txt`  |
 | | Install Tkinker: `brew install python-tk` | Install Tkinker: `sudo apt-get install python3-tk` |
 | | Install PyAudio: `brew install portaudio` |  |
 
