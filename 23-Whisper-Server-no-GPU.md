@@ -52,7 +52,7 @@ From limited testing, the multilingual and the English-only OpenAI Whisper model
 ## Run the Whisper Transcriber Server
 
 1. Install the [git client](https://git-scm.com/downloads) if it's not already installed.
-1. From a `Terminal` window, clone the Whisper Transcriber Sample to your preferred app folder.
+1. From a `Terminal` window, clone the Whisper Transcriber Sample to your preferred repo folder.
 
     ```bash
     git clone https://github.com/gloveboxes/OpenAI-Whisper-Transcriber-Sample.git
