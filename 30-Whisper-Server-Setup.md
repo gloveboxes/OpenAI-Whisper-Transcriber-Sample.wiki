@@ -117,7 +117,7 @@ Make a note of the IP addresses and the port number the server starts on. For ex
 
 You can also run the Whisper Transcriber Service on systems without an NVidia GPU, it'll just be slower.
 
-From limited testing, the `tiny` and `small` models ran with acceptable performance on Windows 11 and on a MacBook M2 Air with 24 GB of RAM, but 16 GB of RAM would be fine.
+From limited testing, the `tiny`, `small`,and `medium` models ran with acceptable performance on Windows 11 with a modern CPU and on a MacBook M2 Air with 16 GB of RAM.
 
 ### Install required Python libraries:
 
