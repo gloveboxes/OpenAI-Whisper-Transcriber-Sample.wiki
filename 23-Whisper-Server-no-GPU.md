@@ -67,13 +67,15 @@ From limited testing, the multilingual and the English-only OpenAI Whisper model
     
     At the time of writing, Whisper multilingual models include `tiny`, `small`, `medium`, and `large`, and English-only models include `tiny.en`, `small.en`, and `medium.en`.
 
-    On Windows:
+    On Windows run the following command to load the `small` multilingual model:
+
+    ```powershell
 
     ```powershell
     python server.py --model small
     ```
 
-    On macOS or Linux:
+    On macOS or Linux run the following command to load the `small` multilingual model:
 
     ```bash
     python3 server.py --model small
