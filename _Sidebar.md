@@ -5,5 +5,4 @@
   - [Install on WSL](21-Whisper-Server-WSL)
   - [Install on Linux](22-Whisper-Server-Linux)
   - [Install no GPU](23-Whisper-Server-no-GPU)
-
 - [Deploy Whisper client](Whisper-Client-Setup)
