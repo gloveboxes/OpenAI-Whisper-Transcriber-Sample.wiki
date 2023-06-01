@@ -101,9 +101,7 @@ You can install the Whisper Transcriber Web app on Windows, macOS, and Linux. No
 
 ## Testing with Postman
 
-You can use Postman to interact with the Whisper Transcriber Service.
-
-The easiest way is with [Postman](https://www.postman.com/).
+The easiest way to test the Whisper Transcriber Service is with [Postman](https://www.postman.com/).
 
 1. Create a new HTTP request
 2. Select `POST`
