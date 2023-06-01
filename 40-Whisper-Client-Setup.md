@@ -2,15 +2,61 @@
 
 The following document describes three ways to interact with the OpenAI Whisper Transcriber Service.
 
-1. The Whisper Transcriber Client app
-2. The Whisper Transcriber Web Client
-3. And using Postman to call the Whisper Transcriber Service REST API.
+1. The Whisper Transcriber Client app - the most capable.
+2. The Whisper Transcriber Web Client - the most convenient.
+3. And using Postman to call the Whisper Transcriber Service REST API - useful for testing.
 
 The following section describes how to install the Whisper Transcriber Client app on the same computer as the Whisper Transcriber Service.
 
-If you are running the Whisper Transcriber Service on Windows WSL and you want to access the Whisper Transcriber Service from a different computer, then you also need to run the [proxy app](#proxy-app-for-windows-wsl) as the Whisper Transcriber Service REST API is not accessible from outside the Windows WSL environment.
+
 
 ![](media/architecture.png)
+
+## The Whisper GUI app
+
+The Whisper GUI app provides a richer experience and allows you to transcribe pre-recorded audio files and audio recorded from your microphone.
+
+If you are running the Whisper Transcriber Service on WSL and you want to run the Whisper GUI app on a different computer, then you need to run the [proxy app](#proxy-app-for-windows-wsl) on the same computer as the Whisper service. The proxy is required as the Whisper Transcriber Service REST API is not accessible from outside the Windows WSL environment. The proxy app will forward the REST API calls to the Whisper Transcriber Service.
+
+![](media/openai_whisper_gui.png)
+
+### Installing the GUI client perquisites
+
+1. From a command prompt, clone the Whisper Transcriber Service Sample repository.
+
+   ```bash
+   git clone https://github.com/gloveboxes/OpenAI-Whisper-Transcriber-Sample.git
+   ```
+
+1. Navigate to the `client` folder.
+
+   ```bash
+   cd OpenAI-Whisper-Transcriber-Sample/client
+   ```
+
+2. Install the required libraries.
+
+| Windows                                                                                                            | macOS                                                                                       | Linux                                                                                            |
+|--------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|
+| Install the latest version of [Python](https://www.python.org/downloads/). At the time of writing, version 3.11.3. | macOS ships with Python 3.9.6.                                                              | Ubuntu ships with Python, but you will need to install pip3: `sudo apt install python3-pip`       |
+| Install the requires Python libraries: `pip3 install -r requirement.txt`                        | Install the requires Python libraries: `pip3 install -r requirement.txt`  | Install the requires Python libraries: `pip3 install -r requirement.txt`  |
+| | Install Tkinker: `brew install python-tk` | Install Tkinker: `sudo apt-get install python3-tk` |
+| | Install PyAudio: `brew install portaudio` |  |
+
+### Start the Whisper app
+
+To start the Whisper GUI app, run the following command from the the `client` folder.
+
+```bash
+python3 whisper_gui.py
+```
+
+### Using the Whisper GUI app
+
+1. The Whisper server endpoint defaults to `localhost`. If you are connecting to the remote Whisper server then enter the IP address or hostname of the remote server.
+2. If you wish to transcribe a pre-recorded audio file, select `Audio folder` to choose the folder containing your audio files, the from the dropdown list, select the audio file to be transcribed, then select `Transcribe`. The audio file will be sent to the Whisper Transcriber Service and the transcription will be displayed in the `Transcription` text box.
+3. If you wish to transcribe audio from your microphone, select `Microphone`, then record your audio. When done, select `Stop recording` and the audio will be sent to the Whisper Transcriber Service and the transcription will be displayed in the `Transcription` text box.
+
 
 ## The Web app
 
@@ -52,48 +98,6 @@ You can install the Whisper Transcriber Web app on Windows, macOS, and Linux. No
    ![](media/openai_whisper_web.png)
 
 
-## The Whisper GUI app
-
-The Whisper GUI app provides a richer experience and allows you to transcribe pre-recorded audio files and audio recorded from your microphone.
-
-![](media/openai_whisper_gui.png)
-
-### Installing the GUI client perquisites
-
-1. From a command prompt, clone the Whisper Transcriber Service Sample repository.
-
-   ```bash
-   git clone https://github.com/gloveboxes/OpenAI-Whisper-Transcriber-Sample.git
-   ```
-
-1. Navigate to the `client` folder.
-
-   ```bash
-   cd OpenAI-Whisper-Transcriber-Sample/client
-   ```
-
-2. Install the required libraries.
-
-| Windows                                                                                                            | macOS                                                                                       | Linux                                                                                            |
-|--------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|
-| Install the latest version of [Python](https://www.python.org/downloads/). At the time of writing, version 3.11.3. | macOS ships with Python 3.9.6.                                                              | Ubuntu ships with Python, but you will need to install pip3: `sudo apt install python3-pip`       |
-| Install the requires Python libraries: `pip3 install -r requirement.txt`                        | Install the requires Python libraries: `pip3 install -r requirement.txt`  | Install the requires Python libraries: `pip3 install -r requirement.txt`  |
-| | Install Tkinker: `brew install python-tk` | Install Tkinker: `sudo apt-get install python3-tk` |
-| | Install PyAudio: `brew install portaudio` |  |
-
-### Start the Whisper app
-
-To start the Whisper GUI app, run the following command from the the `client` folder.
-
-```bash
-python3 whisper_gui.py
-```
-
-### Using the Whisper GUI app
-
-1. The Whisper server endpoint defaults to `localhost`. If you are connecting to the remote Whisper server then enter the IP address or hostname of the remote server.
-2. If you wish to transcribe a pre-recorded audio file, select `Audio folder` to choose the folder containing your audio files, the from the dropdown list, select the audio file to be transcribed, then select `Transcribe`. The audio file will be sent to the Whisper Transcriber Service and the transcription will be displayed in the `Transcription` text box.
-3. If you wish to transcribe audio from your microphone, select `Microphone`, then record your audio. When done, select `Stop recording` and the audio will be sent to the Whisper Transcriber Service and the transcription will be displayed in the `Transcription` text box.
 
 ## Testing with Postman
 
