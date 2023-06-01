@@ -1,4 +1,4 @@
-Deploy and run
+# Deploy and run the Whisper solution
 
 - [Introduction](/gloveboxes/OpenAI-Whisper-Transcriber-Sample/wiki)
 - [Deploy Whisper server](/gloveboxes/OpenAI-Whisper-Transcriber-Sample/wiki/30-Whisper-Server-Setup)
