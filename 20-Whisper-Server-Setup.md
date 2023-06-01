@@ -7,10 +7,6 @@ You can also run the Whisper transcriber server on Windows, macOS, or Linux syst
 ![](media/architecture.png)
 
 
-
-
-
-
 ## Next deploy the Whisper client
 
 [Deploy the Whisper client](Whisper-Client-Setup)
