@@ -43,6 +43,12 @@ Follow these instructions to install the software dependencies for the Whisper t
 
         ![](media/pytorch.png)
 
+2. Test that CUDA/GPU is available to PyTorch. From a WSL terminal, run the following command. If CUDA is available, the command will return `True`.
+
+    ```bash
+    python3 -c "import torch; print(torch.cuda.is_available())"
+    ```
+
 ### Start the Whisper Transcriber Service
 
 1. Install the [git client](https://git-scm.com/downloads) if it's not already installed.
@@ -57,7 +63,7 @@ Follow these instructions to install the software dependencies for the Whisper t
    ```bash
     cd OpenAI-Whisper-Transcriber-Sample/server
     ```
-    
+
 4. Run the following command to start the Whisper Transcriber Service. The model defaults to running the `medium` Whisper model. You can change the model using the `--model` or `-m` parameter.
 
     The following chart is taken from the [OpenAI Whisper Project Description](https://pypi.org/project/openai-whisper/) page and you can use it as a guide to the VRAM requirements for each model.
