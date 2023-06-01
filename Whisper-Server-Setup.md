@@ -143,6 +143,7 @@ From limited testing, the multilingual and the English-only models for `tiny(.en
 |:------|---------|--------|-------|
 | 1 | Ubuntu ships with Python, but you will need to install pip3 `sudo apt install python3-pip`  | macOS ships with Python 3.9.6. | Ubuntu ships with Python, but you will need to install pip3 `sudo apt install python3-pip`       |
 | 2| Install the required Python libraries: `pip3 install openai-whisper flask requests chardet`                        | Install the required Python libraries: `pip3 install openai-whisper flask requests chardet` | Install the required Python libraries: `sudo pip3 install openai-whisper flask requests chardet` |
+| Download the [latest release](https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-win64-gpl.zip) from [FFmpeg-Builds](https://github.com/BtbN/FFmpeg-Builds/releases). Unzip the downloaded FFmpeg file and move to your preferred app folder. From `System Properties`, select `Environment Variables`, and add the path to the FFmpeg bin folder to the path. Close existing `Terminal` windows and open a new `Terminal` window to load the updated environment path. Run the following command to test the installation of FFmpeg. | Install [Homebrew](https://docs.brew.sh/Installation). Install FFmpeg: `brew install ffmpeg`. | Install FFmpeg: `sudo apt install ffmpeg`. |
 
 ### Install FFmpeg on Windows
 
