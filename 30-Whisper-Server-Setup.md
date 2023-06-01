@@ -160,3 +160,7 @@ From limited testing, the `tiny` and `small` models ran with acceptable performa
     ```bash
     python3 server.py --model small
     ```
+
+## Deploy the Whisper client
+
+[Deploy the Whisper client](40-Whisper-Client-Setup)
