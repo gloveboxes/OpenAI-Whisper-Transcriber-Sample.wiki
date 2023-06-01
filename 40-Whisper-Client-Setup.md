@@ -63,14 +63,17 @@ You can install the Whisper Transcriber Web app on Windows, macOS, and Linux. No
 
 To run the OpenAI Whisper Client app, you need to install the required Python Libraries and Tkinker.
 
-### Install the Python Client libraries
+| Windows                                                                                                            | macOS                                                                                       | Linux                                                                                            |
+|--------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|
+| Install the latest version of [Python](https://www.python.org/downloads/). At the time of writing, version 3.11.3. | macOS ships with Python 3.9.6.                                                              | Ubuntu ships with Python, but you will need to install pip3 `sudo apt install python3-pip`       |
+| Install the requires Python libraries: `pip3 install -r requirement.txt`                        | Install the requires Python libraries: `pip3 install -r requirement.txt` | Install the requires Python libraries: `pip3 install -r requirement.txt` |
+| | Install Tkinker: `brew install python-tk` | Install Tkinker: `sudo apt-get install python3-tk` |
+| | Install PyAudio: `brew install portaudio` |  |
 
-1. From the command line, navigate to the `client` folder.
-2. Run the following command to install the required Python libraries.
+<!-- ### Install Python on Windows
 
-   ```bash
-   pip3 install -r requirements.txt
-   ```
+1. Download the latest version of [Python](https://www.python.org/downloads/). At the time of writing, version 3.11.3.
+
 
 ### Installing Tkinker on Linux
 
@@ -80,16 +83,12 @@ apt-get install python-tk
 
 ### Installing Tkinker on macOS
 
-<!-- https://people.csail.mit.edu/hubert/pyaudio/ -->
+https://people.csail.mit.edu/hubert/pyaudio/
 
 ```bash
 brew install python-tk
 brew install portaudio
-```
-
-## Install the and run the Web Client
-
-
+``` -->
 
 
 ## Testing with Postman
