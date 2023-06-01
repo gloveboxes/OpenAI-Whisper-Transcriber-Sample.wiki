@@ -8,8 +8,6 @@ The following document describes three ways to interact with the OpenAI Whisper 
 
 The following section describes how to install the Whisper Transcriber Client app on the same computer as the Whisper Transcriber Service.
 
-
-
 ![](media/architecture.png)
 
 ## The Whisper GUI app
