@@ -139,10 +139,10 @@ From limited testing, the multilingual and the English-only models for `tiny(.en
 
 ### Install required Python libraries:
 
-| WSL                                                                                                            | macOS                                                                                       | Linux                                                                                            |
-|--------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|
-| Ubuntu ships with Python, but you will need to install pip3 `sudo apt install python3-pip`  | macOS ships with Python 3.9.6.                                                              | Ubuntu ships with Python, but you will need to install pip3 `sudo apt install python3-pip`       |
-| Install the required Python libraries: `pip3 install openai-whisper flask requests chardet`                        | Install the required Python libraries: `pip3 install openai-whisper flask requests chardet` | Install the required Python libraries: `sudo pip3 install openai-whisper flask requests chardet` |
+| Step | Windows | macOS  | Linux |
+|:------|---------|--------|-------|
+| 1 | Ubuntu ships with Python, but you will need to install pip3 `sudo apt install python3-pip`  | macOS ships with Python 3.9.6. | Ubuntu ships with Python, but you will need to install pip3 `sudo apt install python3-pip`       |
+| 2| Install the required Python libraries: `pip3 install openai-whisper flask requests chardet`                        | Install the required Python libraries: `pip3 install openai-whisper flask requests chardet` | Install the required Python libraries: `sudo pip3 install openai-whisper flask requests chardet` |
 
 ### Install FFmpeg on Windows
 
