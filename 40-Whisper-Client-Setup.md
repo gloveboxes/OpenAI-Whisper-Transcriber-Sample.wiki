@@ -52,7 +52,7 @@ You can install the Whisper Transcriber Web app on Windows, macOS, and Linux. No
    ![](media/openai_whisper_web.png)
 
 
-## The GUI app
+## The Whisper GUI app
 
 1. See the `Setup` section of the [OpenAI Whisper Project Description](https://pypi.org/project/openai-whisper/) page.
 1. At the time of writing, May 2023, I used Python 3.11.3 and PyTorch 11.7 and the project worked as expected.
