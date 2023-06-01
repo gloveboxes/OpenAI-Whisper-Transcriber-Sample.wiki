@@ -1,9 +1,8 @@
 # Systems without an NVidia GPU
 
-The Whisper Transcriber Service runs on Windows, macOS, and Linux systems without an NVidia GPU, it'll just be slower and the model runs on the CPU.
+The Whisper Transcriber Service runs on Windows, macOS, and Linux systems without an NVidia GPU, it'll just run slower as the Whisper models run on the CPU.
 
 From limited testing, the multilingual and the English-only OpenAI Whisper models for `tiny(.en)`, `small(.en)`, and `medium(.en)` models ran with acceptable performance on Windows 11 with a modern CPU and on a MacBook M2 Air with 16 GB of RAM.
-
 
 ## Install Windows 11 prerequisites
 
@@ -65,6 +64,14 @@ From limited testing, the multilingual and the English-only OpenAI Whisper model
     ```
 
 1. Run the following command to start the Whisper Transcriber Service. The model defaults to running the `medium` Whisper model. You can change the model using the `--model` or `-m` parameter.
+
+    On Windows:
+
+    ```powershell
+    python server.py --model small
+    ```
+
+    On macOS or Linux:
 
     ```bash
     python3 server.py --model small
