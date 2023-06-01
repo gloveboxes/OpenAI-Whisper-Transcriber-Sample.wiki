@@ -54,42 +54,46 @@ You can install the Whisper Transcriber Web app on Windows, macOS, and Linux. No
 
 ## The Whisper GUI app
 
-1. See the `Setup` section of the [OpenAI Whisper Project Description](https://pypi.org/project/openai-whisper/) page.
-1. At the time of writing, May 2023, I used Python 3.11.3 and PyTorch 11.7 and the project worked as expected.
-
-## Installing the GUI client perquisites
+The Whisper GUI app provides a richer experience and allows you to transcribe pre-recorded audio files and audio recorded from your microphone.
 
 ![](media/openai_whisper_gui.png)
 
-To run the OpenAI Whisper Client app, you need to install the required Python Libraries and Tkinker.
+### Installing the GUI client perquisites
+
+1. From a command prompt, clone the Whisper Transcriber Service Sample repository.
+
+   ```bash
+   git clone https://github.com/gloveboxes/OpenAI-Whisper-Transcriber-Sample.git
+   ```
+
+1. Navigate to the `client` folder.
+
+   ```bash
+   cd OpenAI-Whisper-Transcriber-Sample/client
+   ```
+
+2. Install the required libraries.
 
 | Windows                                                                                                            | macOS                                                                                       | Linux                                                                                            |
 |--------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|
-| Install the latest version of [Python](https://www.python.org/downloads/). At the time of writing, version 3.11.3. | macOS ships with Python 3.9.6.                                                              | Ubuntu ships with Python, but you will need to install pip3 `sudo apt install python3-pip`       |
-| Install the requires Python libraries: Change to the `client` folder, then run `pip3 install -r requirement.txt`                        | Install the requires Python libraries: Change to the `client` folder, then run `pip3 install -r requirement.txt`  | Install the requires Python libraries: Change to the `client` folder, then run `pip3 install -r requirement.txt`  |
+| Install the latest version of [Python](https://www.python.org/downloads/). At the time of writing, version 3.11.3. | macOS ships with Python 3.9.6.                                                              | Ubuntu ships with Python, but you will need to install pip3: `sudo apt install python3-pip`       |
+| Install the requires Python libraries: `pip3 install -r requirement.txt`                        | Install the requires Python libraries: `pip3 install -r requirement.txt`  | Install the requires Python libraries: `pip3 install -r requirement.txt`  |
 | | Install Tkinker: `brew install python-tk` | Install Tkinker: `sudo apt-get install python3-tk` |
 | | Install PyAudio: `brew install portaudio` |  |
 
-<!-- ### Install Python on Windows
+### Start the Whisper app
 
-1. Download the latest version of [Python](https://www.python.org/downloads/). At the time of writing, version 3.11.3.
-
-
-### Installing Tkinker on Linux
+To start the Whisper GUI app, run the following command from the the `client` folder.
 
 ```bash
-apt-get install python-tk
+python3 whisper_gui.py
 ```
 
-### Installing Tkinker on macOS
+### Using the Whisper GUI app
 
-https://people.csail.mit.edu/hubert/pyaudio/
-
-```bash
-brew install python-tk
-brew install portaudio
-``` -->
-
+1. The Whisper server endpoint defaults to `localhost`. If you are connecting to the remote Whisper server then enter the IP address or hostname of the remote server.
+2. If you wish to transcribe a pre-recorded audio file, select `Audio folder` to choose the folder containing your audio files, the from the dropdown list, select the audio file to be transcribed, then select `Transcribe`. The audio file will be sent to the Whisper Transcriber Service and the transcription will be displayed in the `Transcription` text box.
+3. If you wish to transcribe audio from your microphone, select `Microphone`, then record your audio. When done, select `Stop recording` and the audio will be sent to the Whisper Transcriber Service and the transcription will be displayed in the `Transcription` text box.
 
 ## Testing with Postman
 
