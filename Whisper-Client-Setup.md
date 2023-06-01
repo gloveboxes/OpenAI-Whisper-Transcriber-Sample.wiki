@@ -155,4 +155,4 @@ If you are running the Whisper Server in WSL and want to run the Whisper GUI app
 
 ## Finished
 
-🎉
+Congratulations! You have successfully installed and tested the Whisper Transcriber Service Sample 🎉
