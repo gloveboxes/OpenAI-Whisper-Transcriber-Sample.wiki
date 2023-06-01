@@ -1,4 +1,4 @@
-# Linux (Ubuntu) with an NVidia GPU
+# Ubuntu with an NVidia GPU
 
 The recommended configuration for running the OpenAI Whisper sample on Linux is:
 
