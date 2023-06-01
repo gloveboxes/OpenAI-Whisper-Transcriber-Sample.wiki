@@ -2,19 +2,19 @@
 
 The ideal and most performant configuration for running the OpenAI Whisper sample is with Windows with WSL 2 and an NVidia GPU or a Linux desktop system with an NVidia GPU.
 
-You can also run the Whisper transcriber server on Windows, macOS or Linux systems [without an NVidia GPU](#systems-without-an-nvidia-gpu). Performance will be slower but more than acceptable when using smaller Whisper models.
+You can also run the Whisper transcriber server on Windows, macOS or Linux systems [without an NVidia GPU](#systems-without-an-nvidia-gpu). The performance will be slower but more than acceptable when using smaller Whisper models.
 
 ![](media/architecture.png)
 
 ## WSL with an NVida GPU
 
-The recommended configuration for running the OpenAI Whisper sample on Windows is with WSL 2 and an NVidia GPU. This configuration is a popular configuration and provides the best performance.
+The recommended configuration for running the OpenAI Whisper sample on Windows is with WSL 2 and an NVidia GPU. This configuration is a popular and provides the best performance.
 
-Ideally your system should have:
+Ideally, your system should have:
 
 1. Windows 11 with WSL 2 and Ubuntu 20.04 LTS.
-1. A modern CPU with 16 GB of RAM. Note, the OpenAI Whisper sample is not CPU intensive.
-1. An NVidia GPU with 10 to 12 GB of VRAM. But you can run smaller Whisper models on GPUs with less VRAM.
+2. A modern CPU with 16 GB of RAM. Note, the OpenAI Whisper sample is not CPU intensive.
+3. An NVidia GPU with 10 to 12 GB of VRAM. But you can run smaller Whisper models on GPUs with less VRAM.
 
 ### Install WSL 2
 
@@ -49,7 +49,7 @@ Follow these instructions to install the software dependencies for the Whisper t
 1. Navigate to the `server` folder.
 1. Run the following command to start the Whisper Transcriber Service. The model defaults to running the `medium` Whisper model. You can change the model using the `--model` or `-m` parameter.
 
-    The following chart is taken from the [OpenAI Whisper Project Description](https://pypi.org/project/openai-whisper/) page and you can use as a guide to the VRAM requirements for each model.
+    The following chart is taken from the [OpenAI Whisper Project Description](https://pypi.org/project/openai-whisper/) page and you can use it as a guide to the VRAM requirements for each model.
 
     ![](media/whisper_model_selection.png)
 
@@ -117,21 +117,21 @@ Make a note of the IP addresses and the port number the server starts on. For ex
 
 You can also run the Whisper Transcriber Service on systems without an NVidia GPU, it'll just be slower.
 
-From limited testing, the `tiny`, `small`,and `medium` models ran with acceptable performance on Windows 11 with a modern CPU and on a MacBook M2 Air with 16 GB of RAM.
+From limited testing, the multilingual and the English-only models for `tiny(.en)`, `small(.en)`, and `medium(.en)` models ran with acceptable performance on Windows 11 with a modern CPU and on a MacBook M2 Air with 16 GB of RAM.
 
 ### Install required Python libraries:
 
 | WSL                                                                                                            | macOS                                                                                       | Linux                                                                                            |
 |--------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|
 | Ubuntu ships with Python, but you will need to install pip3 `sudo apt install python3-pip`  | macOS ships with Python 3.9.6.                                                              | Ubuntu ships with Python, but you will need to install pip3 `sudo apt install python3-pip`       |
-| Install the requires Python libraries: `pip3 install openai-whisper flask requests chardet`                        | Install the requires Python libraries: `pip3 install openai-whisper flask requests chardet` | Install the requires Python libraries: `sudo pip3 install openai-whisper flask requests chardet` |
+| Install the required Python libraries: `pip3 install openai-whisper flask requests chardet`                        | Install the required Python libraries: `pip3 install openai-whisper flask requests chardet` | Install the required Python libraries: `sudo pip3 install openai-whisper flask requests chardet` |
 
 ### Install FFmpeg on Windows
 
 1. You can download the [latest release](https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-win64-gpl.zip) from [FFmpeg-Builds](https://github.com/BtbN/FFmpeg-Builds/releases).
-1. Unzip the downloaded FFmpeg file, move to your preferred app folder.
+1. Unzip the downloaded FFmpeg file and move to your preferred app folder.
 1. From `System Properties`, select `Environment Variables`, and add the path to the FFmpeg bin folder to the path.
-1. Close existing `Terminal` windows, open a new `Terminal` window to load the updated environment path. Run the following command to test the installation of FFmpeg.
+1. Close existing `Terminal` windows and open a new `Terminal` window to load the updated environment path. Run the following command to test the installation of FFmpeg.
 
     ```bash
     ffmpeg -version
