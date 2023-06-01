@@ -32,7 +32,7 @@ If you are running the Whisper Transcriber Service on WSL and you want to run th
    cd OpenAI-Whisper-Transcriber-Sample/client
    ```
 
-2. Install the required libraries.
+1. Install the required libraries for your operating system.
 
 | Windows                                                                                                            | macOS                                                                                       | Linux                                                                                            |
 |--------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|
@@ -78,7 +78,7 @@ You can install the Whisper Transcriber Web app on Windows, macOS, and Linux. No
    cd OpenAI-Whisper-Transcriber-Sample/client
    ```
 
-1. Install the required libraries.
+1. Install the required libraries for your operating system.
 
 | Windows                                                                                                            | macOS                                                                                       | Linux                                                                                            |
 |--------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|
