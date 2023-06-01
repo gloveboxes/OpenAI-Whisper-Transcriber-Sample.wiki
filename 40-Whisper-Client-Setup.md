@@ -2,9 +2,9 @@
 
 The following document describes three ways to interact with the OpenAI Whisper Transcriber Service.
 
-1. The Whisper Transcriber Client app - the most capable.
-2. The Whisper Transcriber Web Client - the most convenient.
-3. And using Postman to call the Whisper Transcriber Service REST API - useful for testing.
+1. The Whisper Transcriber Client app is the most capable.
+2. The Whisper Transcriber Web Client is the most convenient.
+3. And using Postman to call the Whisper Transcriber Service REST API is useful for testing.
 
 The following section describes how to install the Whisper Transcriber Client app on the same computer as the Whisper Transcriber Service.
 
@@ -39,13 +39,13 @@ If you are running the Whisper Transcriber Service on WSL and you want to run th
 | Windows                                                                                                            | macOS                                                                                       | Linux                                                                                            |
 |--------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|
 | Install the latest version of [Python](https://www.python.org/downloads/). At the time of writing, version 3.11.3. | macOS ships with Python 3.9.6.                                                              | Ubuntu ships with Python, but you will need to install pip3: `sudo apt install python3-pip`       |
-| Install the requires Python libraries: `pip3 install -r requirement.txt`                        | Install the requires Python libraries: `pip3 install -r requirement.txt`  | Install the requires Python libraries: `pip3 install -r requirement.txt`  |
+| Install the required Python libraries: `pip3 install -r requirement.txt`                        | Install the required Python libraries: `pip3 install -r requirement.txt`  | Install the required Python libraries: `pip3 install -r requirement.txt`  |
 | | Install Tkinker: `brew install python-tk` | Install Tkinker: `sudo apt-get install python3-tk` |
 | | Install PyAudio: `brew install portaudio` |  |
 
 ### Start the Whisper app
 
-To start the Whisper GUI app, run the following command from the the `client` folder.
+To start the Whisper GUI app, run the following command from the `client` folder.
 
 ```bash
 python3 whisper_gui.py
@@ -54,7 +54,7 @@ python3 whisper_gui.py
 ### Using the Whisper GUI app
 
 1. The Whisper server endpoint defaults to `localhost`. If you are connecting to the remote Whisper server then enter the IP address or hostname of the remote server.
-2. If you wish to transcribe a pre-recorded audio file, select `Audio folder` to choose the folder containing your audio files, the from the dropdown list, select the audio file to be transcribed, then select `Transcribe`. The audio file will be sent to the Whisper Transcriber Service and the transcription will be displayed in the `Transcription` text box.
+2. If you wish to transcribe a pre-recorded audio file, select `Audio folder` to choose the folder containing your audio files, then from the dropdown list, select the audio file to be transcribed, then select `Transcribe`. The audio file will be sent to the Whisper Transcriber Service and the transcription will be displayed in the `Transcription` text box.
 3. If you wish to transcribe audio from your microphone, select `Microphone`, then record your audio. When done, select `Stop recording` and the audio will be sent to the Whisper Transcriber Service and the transcription will be displayed in the `Transcription` text box.
 
 
@@ -71,7 +71,7 @@ You can install the Whisper Transcriber Web app on Windows, macOS, and Linux. No
 | Windows                                                                                                            | macOS                                                                                       | Linux                                                                                            |
 |--------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|
 | Install the latest version of [Python](https://www.python.org/downloads/). At the time of writing, version 3.11.3. | macOS ships with Python 3.9.6.                                                              | Ubuntu ships with Python, but you will need to install pip3 `sudo apt install python3-pip`       |
-| Install the requires Python libraries: `pip3 install requests`                        | Install the requires Python libraries: `pip3 install requests` | Install the requires Python libraries: `sudo pip3 install requests` |
+| Install the required Python libraries: `pip3 install requests`                        | Install the required Python libraries: `pip3 install requests` | Install the required Python libraries: `sudo pip3 install requests` |
 
 ### Start the Web App
 

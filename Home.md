@@ -4,7 +4,7 @@ OpenAI Whisper is a speech-to-text transcription library that uses the [OpenAI W
 
 Welcome to the OpenAI Whisper Transcriber Sample. This sample demonstrates how to use the [openai-whisper](https://pypi.org/project/openai-whisper/) library to transcribe audio files. 
 
-Follow the deployment and run instructions in the right hand navigation panel to deploy the sample.
+Follow the deployment and run instructions in the right-hand navigation panel to deploy the sample.
 
 ## What is OpenAI Whisper?
 
@@ -20,17 +20,17 @@ Quotes from the [OpenAI Whisper](https://openai.com/research/whisper) webpage:
 
 ## Running OpenAI Whisper Sample
 
-The Whisper model is best run on an NVidia GPU from Windows, WSL2, or Linux. The sample code will run on a CPU, both Intel and Apple Silicon are supported, but transcription will be slower. If you are running the model on a CPU then it's recommended to use smaller Whisper models for the transcriptions.
+The Whisper model runs best on an NVidia GPU from WSL2 or Linux. The sample code will run on a CPU, both Intel and Apple Silicon are supported, but transcription will be slower. If you are running the model on a CPU then it's recommended to use smaller Whisper models for the transcriptions.
 
 ## Solution Architecture
 
 The solution is divided into two parts:
 
-1. A Whisper service, that wraps the [openai-whisper](https://pypi.org/project/openai-whisper/) library and loads the Whisper model and exposes the model as a REST API.
+1. A Whisper service, that wraps the [openai-whisper](https://pypi.org/project/openai-whisper/) library and loads the Whisper model, and exposes the model as a REST API.
 2. A Whisper client, that calls the Whisper service to transcribe audio files. There are two clients:
     1. A GUI client that runs on Windows, macOS, and Linux.
     2. A Web client.
 
-The advantage of this architecture is the model is loaded once by the Whisper service, a relatively time consuming process, and called multiple times by the Whisper clients.
+The advantage of this architecture is the model is loaded once by the Whisper service, a relatively time-consuming process, and then called multiple times by the Whisper clients.
 
 ![](media/architecture.png)
