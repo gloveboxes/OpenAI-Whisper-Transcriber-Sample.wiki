@@ -161,6 +161,6 @@ From limited testing, the multilingual and the English-only models for `tiny(.en
     python3 server.py --model small
     ```
 
-## Deploy the Whisper client
+## Next deploy the Whisper client
 
-[Deploy the Whisper client](40-Whisper-Client-Setup)
+[Deploy the Whisper client](Whisper-Client-Setup)

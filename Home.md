@@ -35,6 +35,6 @@ The advantage of this architecture is the model is loaded once by the Whisper se
 
 ![](media/architecture.png)
 
-## Deploy the Whisper server
+## Next deploy the Whisper server
 
 [Deploy the Whisper server](Whisper-Server-Setup)
