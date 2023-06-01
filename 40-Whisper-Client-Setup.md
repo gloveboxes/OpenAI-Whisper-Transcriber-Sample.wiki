@@ -66,7 +66,7 @@ To run the OpenAI Whisper Client app, you need to install the required Python Li
 | Windows                                                                                                            | macOS                                                                                       | Linux                                                                                            |
 |--------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|
 | Install the latest version of [Python](https://www.python.org/downloads/). At the time of writing, version 3.11.3. | macOS ships with Python 3.9.6.                                                              | Ubuntu ships with Python, but you will need to install pip3 `sudo apt install python3-pip`       |
-| Install the requires Python libraries: `pip3 install -r requirement.txt`                        | Install the requires Python libraries: `pip3 install -r requirement.txt` | Install the requires Python libraries: `pip3 install -r requirement.txt` |
+| Install the requires Python libraries: Change to the `client` folder, then run `pip3 install -r requirement.txt`                        | Install the requires Python libraries: `pip3 install -r requirement.txt` | Install the requires Python libraries: `pip3 install -r requirement.txt` |
 | | Install Tkinker: `brew install python-tk` | Install Tkinker: `sudo apt-get install python3-tk` |
 | | Install PyAudio: `brew install portaudio` |  |
 
