@@ -38,7 +38,7 @@ Follow these instructions to install the software dependencies for the Whisper t
     ```bash  
     pip3 uninstall torch
     ```
-    
+
    2. Install the CUDA version of PyTorch. At the time of writing, May 2023, I used PyTorch 11.7. See the [PyTorch website](https://pytorch.org/get-started/locally/) for instructions.
 
         ![](media/pytorch.png)
@@ -53,6 +53,11 @@ Follow these instructions to install the software dependencies for the Whisper t
     ```
 
 3. Navigate to the `server` folder.
+   
+   ```bash
+    cd OpenAI-Whisper-Transcriber-Sample/server
+    ```
+    
 4. Run the following command to start the Whisper Transcriber Service. The model defaults to running the `medium` Whisper model. You can change the model using the `--model` or `-m` parameter.
 
     The following chart is taken from the [OpenAI Whisper Project Description](https://pypi.org/project/openai-whisper/) page and you can use it as a guide to the VRAM requirements for each model.
