@@ -33,7 +33,12 @@ Follow these instructions to install the software dependencies for the Whisper t
    2. Pip3 and FFmpeg: `sudo apt install python3-pip ffmpeg`
    3. OpenAI Whisper, Flask, Requests, and Chardet: `pip3 install openai-whisper flask requests chardet`
 1. Install the CUDA (GPU) version of PyTorch.
-   1. Uninstall the CPU version of PyTorch that was installed with the `openai-whisper` library. `pip3 uninstall torch`
+   1. Uninstall the CPU version of PyTorch that was installed with the `openai-whisper` library. 
+   
+    ```bash  
+    pip3 uninstall torch
+    ```
+    
    2. Install the CUDA version of PyTorch. At the time of writing, May 2023, I used PyTorch 11.7. See the [PyTorch website](https://pytorch.org/get-started/locally/) for instructions.
 
         ![](media/pytorch.png)
