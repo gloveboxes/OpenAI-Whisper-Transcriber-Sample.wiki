@@ -1,3 +1,3 @@
 Deploy and run
 
-[Introduction](/OpenAI-Whisper-Transcriber-Sample/wiki)
+[Introduction](OpenAI-Whisper-Transcriber-Sample/wiki)
