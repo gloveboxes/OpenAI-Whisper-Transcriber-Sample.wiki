@@ -34,3 +34,7 @@ The solution is divided into two parts:
 The advantage of this architecture is the model is loaded once by the Whisper service, a relatively time-consuming process, and then called multiple times by the Whisper clients.
 
 ![](media/architecture.png)
+
+## Deploy the Whisper server
+
+[Deploy the Whisper server](40-Whisper-Server-Setup)
