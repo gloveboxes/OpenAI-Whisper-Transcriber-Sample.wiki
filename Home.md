@@ -4,7 +4,7 @@ OpenAI Whisper is a speech-to-text transcription library that uses the [OpenAI W
 
 Welcome to the OpenAI Whisper Transcriber Sample. This sample demonstrates how to use the [openai-whisper](https://pypi.org/project/openai-whisper/) library to transcribe audio files. 
 
-Follow the deployment and run instructions on the right hand side of this page to deploy the sample.
+Follow the deployment and run instructions in the right hand navigation panel to deploy the sample.
 
 ## What is OpenAI Whisper?
 
