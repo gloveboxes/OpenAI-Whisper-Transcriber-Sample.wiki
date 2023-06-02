@@ -61,8 +61,8 @@ Follow the instructions for your operating system.
    On macOS and Linux:
 
    ```bash
-    python3 whisper_web.py
-    ```
+   python3 whisper_web.py
+   ```
 
 2. Open a web browser and navigate to `http://localhost:5500/` or from a different computer, navigate to `http://<HOST ADDRESS>:5500/`.
 
