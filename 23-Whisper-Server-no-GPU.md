@@ -90,3 +90,7 @@ Follow the instructions for your operating system.
     * Running on http://127.0.0.1:5500
     * Running on http://192.168.1.83:5500
     ```
+
+## Next steps
+
+[Deploy the Whisper client](30-Whisper-Client-Setup)

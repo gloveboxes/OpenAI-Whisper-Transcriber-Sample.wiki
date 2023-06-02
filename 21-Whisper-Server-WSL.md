@@ -85,3 +85,8 @@ Ensure the NVidia drivers are up to date. The NVidia drivers are installed in Wi
    2. Install the CUDA version of PyTorch. At the time of writing, May 2023, I used PyTorch 11.7. See the [PyTorch website](https://pytorch.org/get-started/locally/) for instructions.
 
         ![](media/pytorch.png) -->
+
+
+## Next steps
+
+[Deploy the Whisper client](30-Whisper-Client-Setup)
