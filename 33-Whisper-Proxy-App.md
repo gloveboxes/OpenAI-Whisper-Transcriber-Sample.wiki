@@ -28,3 +28,4 @@ If you are running the Whisper Server in WSL and want to run the Whisper GUI app
    ![](media/proxy_service.png)
 
    The proxy app is now listening for REST API calls on port `5500` and will forward them to the Whisper Transcriber Service running in WSL.
+   
