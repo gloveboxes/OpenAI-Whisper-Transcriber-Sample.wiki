@@ -5,7 +5,7 @@ The recommended configuration for running the OpenAI Whisper sample on Windows i
 Ideally, your system should have:
 
 1. Windows 11 with WSL 2 and Ubuntu 20.04 LTS.
-2. A modern CPU with 16 GB of RAM. Note, the OpenAI Whisper sample is not CPU intensive when running the Whisper models on the GPU.
+2. A modern CPU with 16 GB of RAM.
 3. An NVidia GPU with 10 to 12 GB of VRAM. But you can run smaller Whisper models on GPUs with less VRAM.
 
 ## Update the NVidia drivers
