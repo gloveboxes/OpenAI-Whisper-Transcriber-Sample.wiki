@@ -8,7 +8,7 @@ From limited testing, the multilingual and the English-only OpenAI Whisper model
 
 Follow the instructions for your operating system.
 
-### Install Windows 11 prerequisites
+### Install Windows 11 dependencies
 
 1. Install the latest version of [Python 3](https://www.python.org/downloads/). At the time of writing, June 2023, I used Python 3.11.3.
 
@@ -25,7 +25,7 @@ Follow the instructions for your operating system.
     pip install openai-whisper flask requests chardet
     ```
 
-### Install macOS prerequisites
+### Install macOS dependencies
 
 1. Install `FFmpeg`
    1. Open a terminal window.
@@ -39,7 +39,7 @@ Follow the instructions for your operating system.
     pip3 install openai-whisper flask requests chardet
     ```
 
-### Install Linux prerequisites
+### Install Linux dependencies
 
 1. Install `FFmpeg` and `pip3`
    1. Open a terminal window.
