@@ -31,9 +31,6 @@ Follow the instructions for your operating system.
 1. Install `FFmpeg`, `pip3`, and `Tkinker`.
    1. Open a terminal window.
    2. Run `sudo apt install ffmpeg python3-pip python3-tk`
-2. Install the required Python libraries.
-   1. From a terminal window.
-   2. Install the required Python libraries. Run `pip3 install openai-whisper flask requests chardet`
 
 ## Install the required Python libraries
 

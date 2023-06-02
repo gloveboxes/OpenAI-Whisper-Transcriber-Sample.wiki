@@ -6,29 +6,49 @@ On the same computer as the Whisper Transcriber Service, you can run the Whisper
 
 ## Install the Web App
 
-You can install the Whisper Transcriber Web app on Windows, macOS, and Linux. Note, **important**, on Windows, install the web app on Windows, not in WSL.
+You can install the Whisper Transcriber Web app on Windows, macOS, and Linux. 
 
-1. Install the [git client](https://git-scm.com/downloads) if it's not already installed.
-1. From a command prompt, clone the Whisper Transcriber Service Sample repository.
+> Note, on Windows, install the web app on Windows, not in WSL.
 
-   ```bash
-   git clone https://github.com/gloveboxes/OpenAI-Whisper-Transcriber-Sample.git
-   ```
+## Install system dependencies
 
-1. Navigate to the `client` folder.
+Follow the instructions for your operating system.
 
+### Install Windows 11 dependencies
+
+1. Install the latest version of [Python 3](https://www.python.org/downloads/). At the time of writing, June 2023, Python 3.11.3.
+
+### Install Ubuntu dependencies
+
+1. Install `pip3`.
+   1. Open a terminal window.
+   2. Run `sudo apt install python3-pip`
+
+## Install the required Python libraries
+
+1. From a `Terminal` window, clone the Whisper Transcriber Sample to your preferred repo folder.
+    ```bash
+    git clone https://github.com/gloveboxes/OpenAI-Whisper-Transcriber-Sample.git
+    ```
+2. Navigate to the `client` folder.
    ```bash
    cd OpenAI-Whisper-Transcriber-Sample/client
    ```
+3. Install the required libraries.
 
-1. Install the required libraries for your operating system.
+   On windows:
 
-| Windows                                                                                                            | macOS                                                                                       | Linux                                                                                            |
-|--------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|
-| Install the latest version of [Python](https://www.python.org/downloads/). At the time of writing, version 3.11.3. | macOS ships with Python 3.9.6.                                                              | Ubuntu ships with Python, but you will need to install pip3 `sudo apt install python3-pip`       |
-| Install the required Python libraries: `pip3 install requests`                        | Install the required Python libraries: `pip3 install requests` | Install the required Python libraries: `sudo pip3 install requests` |
+   ```powershell
+   pip install requests
+   ```
 
-### Start the Web App
+   On macOS and Linux:
+
+   ```bash
+   pip3 install requests
+   ```
+
+## Start the Web App
 
 1. Run the following command to start the Whisper Transcriber Web app.
 
@@ -42,4 +62,4 @@ You can install the Whisper Transcriber Web app on Windows, macOS, and Linux. No
 
 ## Finished
 
-Congratulations! You have successfully installed and tested the Whisper Transcriber Service Sample 🎉
+Congratulations! You have successfully installed and run the Whisper Transcriber Service Sample 🎉
