@@ -75,9 +75,14 @@ python3 whisper_gui.py
 
 ## Using the Whisper GUI app
 
-1. The Whisper server endpoint defaults to `http://localhost:5500`. If you are connecting to the remote Whisper server then enter the IP address or hostname of the remote server.
-2. If you wish to transcribe a pre-recorded audio file, select `Audio folder` to choose the folder containing your audio files, then from the dropdown list, select the audio file to be transcribed, then select `Transcribe`. The audio file will be sent to the Whisper Transcriber Service and the transcription will be displayed in the `Transcription` text box.
-3. If you wish to transcribe audio from your microphone, select `Microphone`, then record your audio. When done, select `Stop recording` and the audio will be sent to the Whisper Transcriber Service and the transcription will be displayed in the `Transcription` text box.
+1. The Whisper server endpoint defaults to `http://localhost:5500`. 
+   
+   If you are connecting to a remote Whisper server then review the [Whisper Server anywhere access](35-Whisper-ngrok) page and use the remote endpoint provided by `ngrok`. If you are running the Whisper server locally, then leave the default endpoint
+
+2. Add the Whisper server API key. The API key is displayed in the terminal window when the Whisper server is started.
+3. Select `Update service config` to save the endpoint and API key. Next time you start the Whisper GUI app, the endpoint and API key will be loaded from the `config.json` file.
+4. If you wish to transcribe a pre-recorded audio file, select `Audio folder` to choose the folder containing your audio files, then from the dropdown list, select the audio file to be transcribed, then select `Transcribe`. The audio file will be sent to the Whisper Transcriber Service and the transcription will be displayed in the `Transcription` text box.
+5. If you wish to transcribe audio from your microphone, select `Microphone`, then record your audio. When done, select `Stop recording` and the audio will be sent to the Whisper Transcriber Service and the transcription will be displayed in the `Transcription` text box.
 
 ## Finished
 
