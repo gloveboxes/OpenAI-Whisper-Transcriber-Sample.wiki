@@ -64,9 +64,11 @@ Follow the instructions for your operating system.
    python3 whisper_web.py
    ```
 
-2. Open a web browser and navigate to `http://localhost:5500/` or from a different computer, navigate to `http://<HOST ADDRESS>:5500/`.
+2. Open a web browser and navigate to `http://localhost:5500/`, or from a different computer, navigate to `http://<HOST ADDRESS>:5500/`
 
    ![](media/openai_whisper_web.png)
+
+3. Drag and drop an audio file onto the web page and click `Upload`.
 
 ## Finished
 
