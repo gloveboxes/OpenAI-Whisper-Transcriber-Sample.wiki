@@ -2,6 +2,7 @@
 
 The recommended configuration for running the OpenAI Whisper sample on Ubuntu is:
 
+1. The Whisper Transcriber Service was tested on Ubuntu 20.04 LTS.
 1. An NVidia GPU with 10 to 12 GB of VRAM. But you can run smaller Whisper models on GPUs with less VRAM.
 1. A modern CPU with 16 GB of RAM. With a GPU, the CPU is not heavily used, but you need enough RAM to run the OS and the Whisper Transcriber Service.
 
