@@ -2,7 +2,7 @@
 
 Using Whisper GUI app, you can transcribe pre-recorded audio files and audio recorded from your microphone.
 
-> Note, If you are running the Whisper Transcriber Service on WSL and you want to run the Whisper GUI app on a different computer, then you need to run the [proxy app](33-Whisper-Proxy-App) on the same computer running the Whisper service. 
+> Note, If you are running the Whisper Transcriber Service on WSL and you want to run the Whisper GUI app on a different computer, then you need to run the [proxy app](33-Whisper-Proxy-App) on the same computer running the Whisper service, or alternatively, you can use [ngrok](https://ngrok.com/) to create a secure tunnel to the Whisper service running on your computer.
 
 ![](media/openai_whisper_gui.png)
 
@@ -75,7 +75,7 @@ python3 whisper_gui.py
 
 ## Using the Whisper GUI app
 
-1. The Whisper server endpoint defaults to `localhost`. If you are connecting to the remote Whisper server then enter the IP address or hostname of the remote server.
+1. The Whisper server endpoint defaults to `http://localhost:5500`. If you are connecting to the remote Whisper server then enter the IP address or hostname of the remote server.
 2. If you wish to transcribe a pre-recorded audio file, select `Audio folder` to choose the folder containing your audio files, then from the dropdown list, select the audio file to be transcribed, then select `Transcribe`. The audio file will be sent to the Whisper Transcriber Service and the transcription will be displayed in the `Transcription` text box.
 3. If you wish to transcribe audio from your microphone, select `Microphone`, then record your audio. When done, select `Stop recording` and the audio will be sent to the Whisper Transcriber Service and the transcription will be displayed in the `Transcription` text box.
 
