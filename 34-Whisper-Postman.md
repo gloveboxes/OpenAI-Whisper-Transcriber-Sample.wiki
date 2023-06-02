@@ -18,3 +18,7 @@ The audio file will be transcribed and when complete, will return a JSON documen
     "transcription": " Hi, so how was the gym today? Mabuti. Madaming tao. So what did you do? Ginamit ko yung treadmill. Did you do any stretching? Hindi. Not today? Hindi ngayong araw."
 }
 ```
+
+## Finished
+
+Congratulations! You have successfully installed and tested the Whisper Transcriber Service Sample 🎉

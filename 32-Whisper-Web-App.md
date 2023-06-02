@@ -40,3 +40,6 @@ You can install the Whisper Transcriber Web app on Windows, macOS, and Linux. No
 
    ![](media/openai_whisper_web.png)
 
+## Finished
+
+Congratulations! You have successfully installed and tested the Whisper Transcriber Service Sample 🎉

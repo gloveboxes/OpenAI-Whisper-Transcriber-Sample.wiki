@@ -32,3 +32,6 @@ If you are running the Whisper Server in WSL and want to run the Whisper GUI app
    The app will start, showing the IP addresses that app is using.
 
    ![](media/proxy_service.png)
+
+   The proxy app is now listening for REST API calls on port `5500`.
+   
