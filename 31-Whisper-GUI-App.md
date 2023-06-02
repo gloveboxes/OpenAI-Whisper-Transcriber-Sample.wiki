@@ -21,22 +21,19 @@ Follow the instructions for your operating system.
 
 ### Install macOS dependencies
 
-1. Install `FFmpeg`, `Tkinker`, and `portaudio`.
+1. Install `FFmpeg`, `Tkinker`, and `PortAudio`.
    1. Open a terminal window.
    2. Install [Homebrew](https://docs.brew.sh/Installation).
-   3. Install Tkinker. Run `brew install python-tk`.
-   4. Install PortAudio. Run `brew install portaudio`
-   5. Install FFmpeg. Run `brew install ffmpeg`.
+   3. Run `brew install ffmpeg python-tk portaudio`.
 
 ### Install Ubuntu dependencies
 
-1. Install `FFmpeg`, `pip3`, and Tkinker.
+1. Install `FFmpeg`, `pip3`, and `Tkinker`.
    1. Open a terminal window.
-   2. Install FFmpeg and pip3. Run `sudo apt install ffmpeg python3-pip python3-tk`
+   2. Run `sudo apt install ffmpeg python3-pip python3-tk`
 2. Install the required Python libraries.
    1. From a terminal window.
    2. Install the required Python libraries. Run `pip3 install openai-whisper flask requests chardet`
-
 
 ## Install the required Python libraries
 
