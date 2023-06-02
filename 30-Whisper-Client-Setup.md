@@ -11,13 +11,6 @@ The following section describes how to install the Whisper Transcriber Client ap
 ![](media/architecture.png)
 
 
-## The Web app
-
-On the same computer as the Whisper Transcriber Service, you can run the Whisper Transcriber Web app.
-
-![](media/openai_whisper_web.png)
-
-
 
 
 

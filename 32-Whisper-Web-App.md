@@ -2,6 +2,8 @@
 
 On the same computer as the Whisper Transcriber Service, you can run the Whisper Transcriber Web app. The web app is a simple web page that allows you to select an audio file and transcribe it using the Whisper Transcriber Service.
 
+![](media/openai_whisper_web.png)
+
 ## Install the Web App
 
 You can install the Whisper Transcriber Web app on Windows, macOS, and Linux. Note, **important**, on Windows, install the web app on Windows, not in WSL.
