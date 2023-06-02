@@ -1,4 +1,4 @@
-# Windows WSL 2 with an NVida GPU
+# Windows WSL 2 with an NVidia GPU
 
 The recommended configuration for running the OpenAI Whisper sample on Windows is with WSL 2 and an NVidia GPU. This configuration is popular and provides the best performance. The OpenAI Whisper speech to text transcription runs consistently faster on WSL 2 than natively on Windows.
 
