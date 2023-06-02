@@ -37,4 +37,4 @@ The advantage of this architecture is the model is loaded once by the Whisper se
 
 ## Next deploy the Whisper server
 
-[Deploy the Whisper server](Whisper-Server-Setup)
+[Deploy the Whisper server](20-Whisper-Server-Setup)
