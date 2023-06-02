@@ -1,4 +1,3 @@
-
 # Securely Access the Whisper Transcriber Service from Outside the Local Network
 
 If you want to access the Whisper Server running in WSL or Desktop Linux from a different computer or over the internet then you can use [ngrok](https://ngrok.com/).
