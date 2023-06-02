@@ -37,16 +37,12 @@ From limited testing, the multilingual and the English-only OpenAI Whisper model
 
 ## Install Linux prerequisites
 
-1. Install `FFmpeg`
+1. Install `FFmpeg` and `pip3`
    1. Open a terminal window.
-   2. Install FFmpeg. Run `sudo apt install ffmpeg`
-   3. Test FFmpeg. Run `ffmpeg -version`.
+   2. Install FFmpeg and pip3. Run `sudo apt install ffmpeg python3-pip`
+   3. Test FFmpeg. Run `ffmpeg -version`, the command should return the FFmpeg version.
 
-2. Install `pip3`
-   1. Open a terminal window.
-   2. Install pip3. Run `sudo apt install python3-pip`
-
-3. Install the required Python libraries.
+2. Install the required Python libraries.
    1. From a terminal window.
    2. Install the required Python libraries. Run `pip3 install openai-whisper flask requests chardet`
 

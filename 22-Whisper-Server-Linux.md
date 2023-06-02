@@ -8,45 +8,48 @@ The recommended configuration for running the OpenAI Whisper sample on Linux is:
 ### Install the NVidia GPU Drivers
 
 1. Install the NVidia GPU drivers. See the [NVidia website](https://www.nvidia.com/Download/index.aspx) for instructions.
-1. Update the system: `sudo apt update && sudo apt upgrade`. Restart the system if necessary.
-1. Install pip3 and FFmpeg: `sudo apt install python3-pip ffmpeg`
-1. Install the required Python libraries: `sudo pip3 install openai-whisper flask requests chardet`
 
-### Install the CUDA (GPU) version of PyTorch
+## Install Linux prerequisites
 
-1. Uninstall the CPU version of PyTorch that was installed with the `openai-whisper` library.
-1. Install the CUDA version of PyTorch. At the time of writing, May 2023, I used PyTorch 11.7. See the [PyTorch website](https://pytorch.org/get-started/locally/) for instructions.
+1. Ensure the Ubuntu system is up to date.
+   1. Open a terminal window.
+   2. Run `sudo apt update && sudo apt upgrade`.
+   3. Restart if necessary.
+2. Install `FFmpeg` and `pip3`
+   1. Open a terminal window.
+   2. Install FFmpeg and pip3. Run `sudo apt install ffmpeg python3-pip`
+   3. Test FFmpeg. Run `ffmpeg -version`, the command should return the FFmpeg version.
+3. Install the required Python libraries.
+   1. From a terminal window.
+   2. Install the required Python libraries. Run `pip3 install openai-whisper flask requests chardet`
+4. Test that CUDA/GPU is available to PyTorch.
+   1. From a WSL terminal.
+   2. Run the following command, if CUDA is available, the command will return `True`.
+    ```bash
+    python3 -c "import torch; print(torch.cuda.is_available())"
+    ```
 
-    ![](media/pytorch.png)
+## Start the Whisper Transcriber Service
 
-### Start the Whisper Transcriber Service
-
-1. Install the [git client](https://git-scm.com/downloads) if it's not already installed.
-1. Clone the Whisper Transcriber Sample to WSL.
-
+1. From a WSL terminal.
+2. Clone the Whisper Transcriber Sample to your preferred repo folder.
     ```bash
     git clone https://github.com/gloveboxes/OpenAI-Whisper-Transcriber-Sample.git
     ```
-
-1. Navigate to the `server` folder.
-1. Run the following command to start the Whisper Transcriber Service. The model defaults to running the `medium` Whisper model. You can change the model using the `--model` or `-m` parameter.
-
-    The following chart is taken from the [OpenAI Whisper Project Description](https://pypi.org/project/openai-whisper/) page and you can use as a guide to the VRAM requirements for each model.
-
-    ![](media/whisper_model_selection.png)
-
-    ```bash
-    python3 server.py
+3. Navigate to the `server` folder.
+   ```bash
+    cd OpenAI-Whisper-Transcriber-Sample/server
     ```
-
+4. Run the following command to start the Whisper Transcriber Service. The model defaults to running the `medium` Whisper model. You can change the model using the `--model` or `-m` parameter.
+1. Review the following chart is taken from the [OpenAI Whisper Project Description](https://pypi.org/project/openai-whisper/) page and select the model that will fit in the VRAM of your GPU. At the time of writing, Whisper multilingual models include `tiny`, `small`, `medium`, and `large`, and English-only models include `tiny.en`, `small.en`, and `medium.en`.
+   ![](media/whisper_model_selection.png)
+2. Start the Whisper Transcriber Service specifying the model using the `--model` or `-m` parameter.
     ```bash
-    python3 server.py --model large
+    python3 server.py --model medium
     ```
-
-Make a note of the IP addresses and the port number the server starts on. For example:
-
-```text
- * Running on all addresses (0.0.0.0)
- * Running on http://127.0.0.1:5500
- * Running on http://192.168.1.83:5500
-```
+3. Check the Whisper Transcriber Service starts correctly and displays the following message.
+    ```text
+    * Running on all addresses (0.0.0.0)
+    * Running on http://127.0.0.1:5500
+    * Running on http://192.168.1.83:5500
+    ```
