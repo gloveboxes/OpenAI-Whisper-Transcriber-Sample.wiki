@@ -10,7 +10,7 @@ Follow the instructions for your operating system.
 
 ### Install Windows 11 dependencies
 
-1. Install the latest version of [Python 3](https://www.python.org/downloads/). At the time of writing, June 2023, I used Python 3.11.3.
+1. Install the latest version of [Python 3](https://www.python.org/downloads/). At the time of writing, June 2023, Python 3.11.3.
 
 2. Install `FFmpeg`.
    1. You can download the [latest release](https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-win64-gpl.zip) from [FFmpeg-Builds](https://github.com/BtbN/FFmpeg-Builds/releases).

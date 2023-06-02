@@ -12,12 +12,12 @@ Follow the instructions for your operating system.
 
 ### Install Windows 11 dependencies
 
-1. Install the latest version of [Python 3](https://www.python.org/downloads/). At the time of writing, June 2023, I used Python 3.11.3.
+1. Install the latest version of [Python 3](https://www.python.org/downloads/). At the time of writing, June 2023, Python 3.11.3.
 2. Install `FFmpeg`.
    1. You can download the [latest release](https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-win64-gpl.zip) from [FFmpeg-Builds](https://github.com/BtbN/FFmpeg-Builds/releases).
-   1. Unzip the downloaded FFmpeg file and move to your preferred app folder.
-   1. From `System Properties`, select `Environment Variables`, and add the path to the FFmpeg bin folder to the path.
-   1. Test FFmpeg. From a new terminal window, run `ffmpeg -version`.
+   2. Unzip the downloaded FFmpeg file and move to your preferred app folder.
+   3. From `System Properties`, select `Environment Variables`, and add the path to the FFmpeg bin folder to the path.
+   4. Test FFmpeg. From a new terminal window, run `ffmpeg -version`.
 3. From a terminal window, install the required Python libraries.
     ```bash
     pip install openai-whisper flask requests chardet
