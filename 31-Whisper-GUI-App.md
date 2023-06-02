@@ -18,10 +18,6 @@ Follow the instructions for your operating system.
    2. Unzip the downloaded FFmpeg file and move to your preferred app folder.
    3. From `System Properties`, select `Environment Variables`, and add the path to the FFmpeg bin folder to the path.
    4. Test FFmpeg. From a new terminal window, run `ffmpeg -version`.
-3. From a terminal window, install the required Python libraries.
-    ```bash
-    pip install openai-whisper flask requests chardet
-    ```
 
 ### Install macOS dependencies
 
@@ -31,10 +27,6 @@ Follow the instructions for your operating system.
    3. Install Tkinker. Run `brew install python-tk`.
    4. Install PortAudio. Run `brew install portaudio`
    5. Install FFmpeg. Run `brew install ffmpeg`.
-2. From a terminal window, install the required Python libraries.
-    ```bash
-    pip3 install openai-whisper flask requests chardet
-    ```
 
 ### Install Ubuntu dependencies
 
