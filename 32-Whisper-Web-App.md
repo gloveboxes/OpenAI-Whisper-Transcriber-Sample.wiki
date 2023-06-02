@@ -52,11 +52,19 @@ Follow the instructions for your operating system.
 
 1. Run the following command to start the Whisper Transcriber web app.
 
+   On Windows:
+
+   ```powershell
+   python whisper_web.py
+   ```
+
+   On macOS and Linux:
+
    ```bash
     python3 whisper_web.py
     ```
 
-1. Open a web browser and navigate to `http://localhost:5500/` or from a different computer, navigate to `http://<HOST ADDRESS>:5500/`.
+2. Open a web browser and navigate to `http://localhost:5500/` or from a different computer, navigate to `http://<HOST ADDRESS>:5500/`.
 
    ![](media/openai_whisper_web.png)
 
