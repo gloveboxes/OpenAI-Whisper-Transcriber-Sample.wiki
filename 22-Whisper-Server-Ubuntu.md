@@ -55,6 +55,12 @@ The recommended configuration for running the OpenAI Whisper sample on Ubuntu is
     * Running on http://192.168.1.83:5500
     ```
 
+4. The `Whisper API Key` will be also be displayed. Save the `Whisper API Key` somewhere safe, you'll need the key to configure the Whisper client.
+
+    ```text
+    Whisper API Key: <key>
+    ```
+
 ## Next steps
 
 [Deploy the Whisper client](30-Whisper-Client-Setup)

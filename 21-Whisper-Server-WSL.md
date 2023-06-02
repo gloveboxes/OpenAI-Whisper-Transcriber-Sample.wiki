@@ -71,7 +71,11 @@ Ensure the NVidia drivers are up to date. The NVidia drivers are installed in Wi
     * Running on http://192.168.1.83:5500
     ```
 
+4. The `Whisper API Key` will be also be displayed. Save the `Whisper API Key` somewhere safe, you'll need the key to configure the Whisper client.
 
+    ```text
+    Whisper API Key: <key>
+    ```
 
 <!-- 4. Install the CUDA (GPU) version of PyTorch.
    1. Uninstall the CPU version of PyTorch that was installed with the `openai-whisper` library.
