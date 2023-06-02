@@ -9,4 +9,5 @@
   - [The OpenAI Whisper GUI App](31-Whisper-GUI-App)
   - [The OpenAI Whisper Web App](32-Whisper-Web-App)
   - [Whisper Server anywhere access](35-Whisper-ngrok)
+  - [Whisper Server intranet access](33-Whisper-intranet)
   - [Test the Whisper Server](34-Whisper-Postman)
