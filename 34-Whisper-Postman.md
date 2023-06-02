@@ -1,6 +1,8 @@
-## Testing with Postman
+# Testing with Postman
 
 The easiest way to test the Whisper Transcriber Service is with [Postman](https://www.postman.com/).
+
+Start Postman and create a new HTTP request.
 
 1. Create a new HTTP request
 2. Select `POST`

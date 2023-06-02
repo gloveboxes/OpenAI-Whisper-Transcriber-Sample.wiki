@@ -15,4 +15,4 @@ The following section describes how to install the Whisper Transcriber Client ap
 - [Whisper GUI App](31-Whisper-GUI-App)
 - [Whisper Web App](32-Whisper-Web-App)
 - [Whisper Proxy App](33-Whisper-Proxy-App)
-- [Whisper and Postman](34-Whisper-and-Postman)
+- [Whisper and Postman](34-Whisper-Postman)
