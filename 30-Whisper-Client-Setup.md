@@ -162,6 +162,6 @@ Congratulations! You have successfully installed and tested the Whisper Transcri
 
 ## Next deploy the Whisper client for your system
 
-- [Windows client](31-Whisper-Windows-Client)
-- [macOS client](32-Whisper-macOS-Client)
-- [Linux client](33-Whisper-Linux-Client)
+- [Whisper GUI App](31-Whisper-GUI-App)
+- [Whisper Web App](32-Whisper-Web-App)
+- [Whisper Proxy App](33-Whisper-Proxy-App)
