@@ -2,7 +2,7 @@
 
 Using Whisper GUI app, you can transcribe pre-recorded audio files and audio recorded from your microphone.
 
-> Note, If you are running the Whisper Transcriber Service on WSL and you want to run the Whisper GUI app on a different computer, then you need to run the [proxy app](33-Whisper-Proxy-App) on the same computer running the Whisper service. The proxy is required as the Whisper Transcriber Service REST API is not accessible from outside the Windows WSL environment. The proxy app will forward the REST API calls to the Whisper Transcriber Service.
+> Note, If you are running the Whisper Transcriber Service on WSL and you want to run the Whisper GUI app on a different computer, then you need to run the [proxy app](33-Whisper-Proxy-App) on the same computer running the Whisper service. 
 
 ![](media/openai_whisper_gui.png)
 
