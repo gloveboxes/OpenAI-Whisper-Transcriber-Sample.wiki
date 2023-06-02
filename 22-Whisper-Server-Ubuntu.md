@@ -1,6 +1,6 @@
 # Ubuntu with an NVidia GPU
 
-The recommended configuration for running the OpenAI Whisper sample on Linux is:
+The recommended configuration for running the OpenAI Whisper sample on Ubuntu is:
 
 1. An NVidia GPU with 10 to 12 GB of VRAM. But you can run smaller Whisper models on GPUs with less VRAM.
 1. A modern CPU with 16 GB of RAM. With a GPU, the CPU is not heavily used, but you need enough RAM to run the OS and the Whisper Transcriber Service.
@@ -9,7 +9,7 @@ The recommended configuration for running the OpenAI Whisper sample on Linux is:
 
 1. Install the NVidia GPU drivers. See the [NVidia website](https://www.nvidia.com/Download/index.aspx) for instructions.
 
-## Install Linux prerequisites
+## Install Ubuntu prerequisites
 
 1. Ensure the Ubuntu system is up to date.
    1. Open a terminal window.

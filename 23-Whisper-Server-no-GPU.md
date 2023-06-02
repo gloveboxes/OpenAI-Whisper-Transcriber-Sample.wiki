@@ -39,7 +39,7 @@ Follow the instructions for your operating system.
     pip3 install openai-whisper flask requests chardet
     ```
 
-### Install Linux dependencies
+### Install Ubuntu dependencies
 
 1. Install `FFmpeg` and `pip3`
    1. Open a terminal window.
@@ -77,7 +77,7 @@ Follow the instructions for your operating system.
     python server.py --model small
     ```
 
-    On macOS or Linux run the following command to load the `small` multilingual model:
+    On macOS or Ubuntu run the following command to load the `small` multilingual model:
 
     ```bash
     python3 server.py --model small
