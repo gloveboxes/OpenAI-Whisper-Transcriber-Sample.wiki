@@ -70,8 +70,6 @@ Follow the instructions for your operating system.
     On Windows run the following command to load the `small` multilingual model:
 
     ```powershell
-
-    ```powershell
     python server.py --model small
     ```
 
