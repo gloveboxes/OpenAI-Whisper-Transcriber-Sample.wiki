@@ -17,9 +17,10 @@ If you want to access the Whisper Server running in WSL or Desktop Linux from a 
 
    ![](media/ngrok_client.png)
 
+   Ngrok is now listening for REST API calls and will forward them to the Whisper Transcriber Service running in WSL listening on port 5500.
+
 5. Update the `Whisper server address` in the Whisper GUI app to the `Forwarding` address shown in the `ngrok` app.
 
    ![](media/openai_whisper_gui_ngrok.png)
 
-   Ngrok is now listening for REST API calls and will forward them to the Whisper Transcriber Service running in WSL listening on port 5500.
    
