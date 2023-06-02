@@ -17,8 +17,6 @@ Ensure the NVidia drivers are up to date. The NVidia drivers are installed in Wi
 1. Follow the instructions to [install WSL](https://learn.microsoft.com/en-us/windows/wsl/install).
 2. This sample was tested with Ubuntu 20.04 LTS running in WSL 2. You can download Ubuntu 20.04 LTS from the [Microsoft Store](https://apps.microsoft.com/store/detail/ubuntu-2004/9N6SVWS3RX71).
 
-
-
 ## Install software dependencies
 
 1. Update the Ubuntu system.
