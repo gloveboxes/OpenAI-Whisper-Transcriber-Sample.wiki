@@ -159,3 +159,9 @@ If you are running the Whisper Server in WSL and want to run the Whisper GUI app
 ## Finished
 
 Congratulations! You have successfully installed and tested the Whisper Transcriber Service Sample 🎉
+
+## Next deploy the Whisper client for your system
+
+- [Windows client](31-Whisper-Windows-Client)
+- [macOS client](32-Whisper-macOS-Client)
+- [Linux client](33-Whisper-Linux-Client)
