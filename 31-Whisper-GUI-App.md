@@ -75,9 +75,9 @@ python3 whisper_gui.py
 
 ## Using the Whisper GUI app
 
-1. The Whisper server endpoint defaults to `http://localhost:5500`. 
+1. The Whisper server endpoint defaults to `http://localhost:5500`. This is the endpoint to use when the Whisper server and the Whisper GUI app are running on the same system.
    
-   If you are connecting to a remote Whisper server then review the [Whisper Server anywhere access](35-Whisper-ngrok) page and use the remote endpoint provided by `ngrok`. If you are running the Whisper server locally, then leave the default endpoint
+   If you are connecting to a remote Whisper server then review the [Whisper Server anywhere access](35-Whisper-ngrok) page and use the remote endpoint provided by `ngrok`.
 
 2. Add the Whisper server API key. The API key is displayed in the terminal window when the Whisper server is started.
 3. Select `Update service config` to save the endpoint and API key. Next time you start the Whisper GUI app, the endpoint and API key will be loaded from the `config.json` file.
