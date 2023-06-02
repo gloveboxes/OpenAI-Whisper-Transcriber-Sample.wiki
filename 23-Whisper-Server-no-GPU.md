@@ -25,7 +25,7 @@ From limited testing, the multilingual and the English-only OpenAI Whisper model
 
 1. Install `FFmpeg`
    1. Open a terminal window.
-   1. Install [Homebrew](https://docs.brew.sh/Installation). 
+   1. Install [Homebrew](https://docs.brew.sh/Installation).
    1. Install FFmpeg. Run `brew install ffmpeg`.
    1. Test FFmpeg. Run `ffmpeg -version`.
 
@@ -66,7 +66,7 @@ From limited testing, the multilingual and the English-only OpenAI Whisper model
     ```
 
 2. Run the following command to start the Whisper Transcriber Service. The model defaults to running the `medium` Whisper model. You can change the model using the `--model` or `-m` parameter.
-    
+
     At the time of writing, Whisper multilingual models include `tiny`, `small`, `medium`, and `large`, and English-only models include `tiny.en`, `small.en`, and `medium.en`.
 
     On Windows run the following command to load the `small` multilingual model:
@@ -81,4 +81,12 @@ From limited testing, the multilingual and the English-only OpenAI Whisper model
 
     ```bash
     python3 server.py --model small
+    ```
+
+3. Check the Whisper Transcriber Service starts correctly and displays the following message.
+
+    ```text
+    * Running on all addresses (0.0.0.0)
+    * Running on http://127.0.0.1:5500
+    * Running on http://192.168.1.83:5500
     ```
