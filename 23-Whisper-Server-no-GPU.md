@@ -4,7 +4,7 @@ The Whisper Transcriber Service runs on Windows, macOS, and Linux systems withou
 
 From limited testing, the multilingual and the English-only OpenAI Whisper models for `tiny(.en)`, `small(.en)`, and `medium(.en)` models ran with acceptable performance on Windows 11 with a modern CPU and on a MacBook M2 Air with 16 GB of RAM.
 
-## Install dependencies
+## Install system dependencies
 
 Follow the instructions for your operating system.
 
@@ -31,7 +31,6 @@ Follow the instructions for your operating system.
    1. Open a terminal window.
    1. Install [Homebrew](https://docs.brew.sh/Installation).
    1. Install FFmpeg. Run `brew install ffmpeg`.
-   1. Test FFmpeg. Run `ffmpeg -version`.
 
 2. From a terminal window, install the required Python libraries.
 
@@ -44,7 +43,6 @@ Follow the instructions for your operating system.
 1. Install `FFmpeg` and `pip3`
    1. Open a terminal window.
    2. Install FFmpeg and pip3. Run `sudo apt install ffmpeg python3-pip`
-   3. Test FFmpeg. Run `ffmpeg -version`, the command should return the FFmpeg version.
 
 2. Install the required Python libraries.
    1. From a terminal window.
