@@ -7,6 +7,8 @@ You can also run the Whisper transcriber server on Windows, macOS, or Linux (tes
 ![](media/architecture.png)
 
 
-## Next deploy the Whisper client
+## Next deploy the Whisper server for your system
 
-[Deploy the Whisper client](Whisper-Client-Setup)
+- [Windows WSL with NVidia GPU](21-Whisper-Server-WSL)
+- [Ubuntu with NVidia GPU](22-Whisper-Server-Ubuntu)
+- [Systems with no NVidia GPU](23-Whisper-Server-no-GPU)
