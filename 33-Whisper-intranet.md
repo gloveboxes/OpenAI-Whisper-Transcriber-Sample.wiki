@@ -28,4 +28,6 @@ If you are running the Whisper Server in WSL and want to run the Whisper GUI app
    ![](media/proxy_service.png)
 
    The proxy app is now listening for REST API calls on port `5600` and will forward them to the Whisper Transcriber Service running in WSL.
+
+   In the Whisper GUI app, update the `Whisper server address` to the IP address of the Windows machine running the proxy app. For example `http://whisper:5600`.
    
