@@ -58,7 +58,7 @@ Ensure the NVidia drivers are up to date. The NVidia drivers are installed in Wi
 3. Update the `server/config.json` file to set your desired Whisper model. For example, to use the `medium` model, set the `model` property to `medium`.
 
     ```json
-    { "model": "medium.en" }
+    { "model": "medium" }
     ```
 4. Start the Whisper Transcriber Service.
 
