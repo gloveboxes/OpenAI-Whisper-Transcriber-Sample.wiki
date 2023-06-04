@@ -41,37 +41,42 @@ Ensure the NVidia drivers are up to date. The NVidia drivers are installed in Wi
 ## Start the Whisper Transcriber Service
 
 1. From a WSL terminal.
-2. Clone the Whisper Transcriber Sample to your preferred repo folder.
+1. Clone the Whisper Transcriber Sample to your preferred repo folder.
 
     ```bash
     git clone https://github.com/gloveboxes/OpenAI-Whisper-Transcriber-Sample.git
     ```
 
-3. Navigate to the `server` folder.
+1. Navigate to the `server` folder.
 
    ```bash
     cd OpenAI-Whisper-Transcriber-Sample/server
     ```
 
-4. Run the following command to start the Whisper Transcriber Service. The model defaults to running the `medium` Whisper model. You can change the model using the `--model` or `-m` parameter.
+1. Run the following command to start the Whisper Transcriber Service. The model defaults to running the `medium` Whisper model. You can change the model using the `--model` or `-m` parameter.
 
 1. Review the following chart is taken from the [OpenAI Whisper Project Description](https://pypi.org/project/openai-whisper/) page and select the model that will fit in the VRAM of your GPU. At the time of writing, Whisper multilingual models include `tiny`, `small`, `medium`, and `large`, and English-only models include `tiny.en`, `small.en`, and `medium.en`.
    ![](media/whisper_model_selection.png)
-2. Start the Whisper Transcriber Service specifying the model using the `--model` or `-m` parameter.
+1. Update the `server/config.json` file to set your desired Whisper model. For example, to use the `medium` model, set the `model` property to `medium`.
+
+    ```json
+    { "model": "medium.en" }
+    ```
+1. Start the Whisper Transcriber Service.
 
     ```bash
-    python3 server.py --model medium
+    gunicorn --bind 0.0.0.0:5500 wsgi:app
     ```
 
-3. Check the Whisper Transcriber Service starts correctly and displays the following message.
+1. Check the Whisper Transcriber Service starts correctly. You should see output similar to the following.
 
     ```text
-    * Running on all addresses (0.0.0.0)
-    * Running on http://127.0.0.1:5500
-    * Running on http://192.168.1.83:5500
+   [2023-06-04 18:53:46.194411] Whisper API Key: 17ce01e9-ac65-49c8-9cc9-18d8deb78197
+   [2023-06-04 18:53:50.375244] Model: medium loaded.
+   [2023-06-04 18:53:50.375565] Ready to transcribe audio files.
     ```
 
-4. The `Whisper API Key` will be also be displayed. Save the `Whisper API Key` somewhere safe, you'll need the key to configure the Whisper client.
+1. The `Whisper API Key` will be also be displayed. Save the `Whisper API Key` somewhere safe, you'll need the key to configure the Whisper client.
 
     ```text
     Whisper API Key: <key>
