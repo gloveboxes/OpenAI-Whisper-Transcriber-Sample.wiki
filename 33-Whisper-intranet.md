@@ -1,7 +1,9 @@
 
 # The Proxy App for Windows WSL
 
-If you are running the Whisper Server in WSL and want to run the Whisper GUI app from a different computer on the same LAN, then run the `proxy.py` app on the same machine as the Whisper Transcriber Service. This is because the Whisper Transcriber Service REST API is not accessible from outside the Windows WSL environment. The `proxy` app runs on Windows and will forward the REST API calls to the Whisper Transcriber Service running in WSL
+If you are running the Whisper Server in WSL and want to run the Whisper GUI app from a different computer on the same LAN, then run the `proxy.py` app on the same machine as the Whisper Transcriber Service. This is because the Whisper Transcriber Service REST API is not accessible from outside the Windows WSL environment. The `proxy` app runs on Windows and will forward the REST API calls to the Whisper Transcriber Service running in WSL.
+
+The advantage of the `proxy` app compared to the `ngrok` is that the `proxy` app connection between the client and server will be a lot faster as traffic is not routed through the internet.
 
 ## Install the Proxy App
 
