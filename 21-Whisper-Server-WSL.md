@@ -38,13 +38,13 @@ Ensure the NVidia drivers are up to date. The NVidia drivers are installed in Wi
 
 1. From a WSL terminal.
 1. Clone the Whisper Transcriber Sample to your preferred repo folder.
-        ```bash
-        git clone https://github.com/gloveboxes/OpenAI-Whisper-Transcriber-Sample.git
-        ```
+    ```bash
+    git clone https://github.com/gloveboxes/OpenAI-Whisper-Transcriber-Sample.git
+    ```
 1. Navigate to the `server` folder.
-        ```bash
-        cd OpenAI-Whisper-Transcriber-Sample/server
-        ```
+    ```bash
+    cd OpenAI-Whisper-Transcriber-Sample/server
+    ```
 1. Install the required Python libraries.
    1. From a terminal window.
    2. Install the required Python libraries. Run 
@@ -77,17 +77,6 @@ Ensure the NVidia drivers are up to date. The NVidia drivers are installed in Wi
     ```text
     Whisper API Key: <key>
     ```
-<!-- 4. Install the CUDA (GPU) version of PyTorch.
-   1. Uninstall the CPU version of PyTorch that was installed with the `openai-whisper` library.
-
-    ```bash
-    pip3 uninstall torch
-    ```
-
-   2. Install the CUDA version of PyTorch. At the time of writing, May 2023, I used PyTorch 11.7. See the [PyTorch website](https://pytorch.org/get-started/locally/) for instructions.
-
-        ![](media/pytorch.png) -->
-
 
 ## Next steps
 

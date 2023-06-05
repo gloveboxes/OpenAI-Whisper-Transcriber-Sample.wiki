@@ -32,13 +32,13 @@ The recommended configuration for running the OpenAI Whisper sample on Ubuntu is
 
 1. From a WSL terminal.
 1. Clone the Whisper Transcriber Sample to your preferred repo folder.
-        ```bash
-        git clone https://github.com/gloveboxes/OpenAI-Whisper-Transcriber-Sample.git
-        ```
+    ```bash
+    git clone https://github.com/gloveboxes/OpenAI-Whisper-Transcriber-Sample.git
+    ```
 1. Navigate to the `server` folder.
-        ```bash
-        cd OpenAI-Whisper-Transcriber-Sample/server
-        ```
+    ```bash
+    cd OpenAI-Whisper-Transcriber-Sample/server
+    ```
 1. Install the required Python libraries.
    1. From a terminal window.
    2. Install the required Python libraries. Run 
@@ -55,23 +55,23 @@ The recommended configuration for running the OpenAI Whisper sample on Ubuntu is
    ![](media/whisper_model_selection.png)
 
 4. Update the `server/config.json` file to set your desired Whisper model. For example, to use the `medium` model, set the `model` property to `medium`.
-        ```json
-        { "model": "medium" }
-        ```
+    ```json
+    { "model": "medium" }
+    ```
 5. Start the Whisper Transcriber Service.
-        ```bash
-        gunicorn --bind 0.0.0.0:5500 wsgi:app
-        ```
+    ```bash
+    gunicorn --bind 0.0.0.0:5500 wsgi:app
+    ```
 6. Check the Whisper Transcriber Service starts correctly. You should see output similar to the following.
-        ```text
+    ```text
     [2023-06-04 18:53:46.194411] Whisper API Key: 17ce01e9-ac65-49c8-9cc9-18d8deb78197
     [2023-06-04 18:53:50.375244] Model: medium loaded.
     [2023-06-04 18:53:50.375565] Ready to transcribe audio files.
-        ```
+    ```
 7. The `Whisper API Key` will be also be displayed. Save the `Whisper API Key` somewhere safe, you'll need the key to configure the Whisper client.
-        ```text
-        Whisper API Key: <key>
-        ```
+    ```text
+    Whisper API Key: <key>
+    ```
 
 ## Next steps
 
