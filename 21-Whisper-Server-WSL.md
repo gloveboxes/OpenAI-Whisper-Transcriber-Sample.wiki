@@ -60,23 +60,23 @@ Ensure the NVidia drivers are up to date. The NVidia drivers are installed in Wi
 1. Review the following chart is taken from the [OpenAI Whisper Project Description](https://pypi.org/project/openai-whisper/) page and select the model that will fit in the VRAM of your GPU. At the time of writing, Whisper multilingual models include `tiny`, `small`, `medium`, and `large`, and English-only models include `tiny.en`, `small.en`, and `medium.en`.
    ![](media/whisper_model_selection.png)
 1. Update the `server/config.json` file to set your desired Whisper model. For example, to use the `medium` model, set the `model` property to `medium`.
-        ```json
-        { "model": "medium" }
-        ```
+    ```json
+    { "model": "medium" }
+    ```
 1. Start the Whisper Transcriber Service.
-        ```bash
-        gunicorn --bind 0.0.0.0:5500 wsgi:app
-        ```
+    ```bash
+    gunicorn --bind 0.0.0.0:5500 wsgi:app
+    ```
 1. Check the Whisper Transcriber Service starts correctly. You should see output similar to the following.
-        ```text
+    ```text
     [2023-06-04 18:53:46.194411] Whisper API Key: 17ce01e9-ac65-49c8-9cc9-18d8deb78197
     [2023-06-04 18:53:50.375244] Model: medium loaded.
     [2023-06-04 18:53:50.375565] Ready to transcribe audio files.
-        ```
+    ```
 1. The `Whisper API Key` will be also be displayed. Save the `Whisper API Key` somewhere safe, you'll need the key to configure the Whisper client.
-        ```text
-        Whisper API Key: <key>
-        ```
+    ```text
+    Whisper API Key: <key>
+    ```
 <!-- 4. Install the CUDA (GPU) version of PyTorch.
    1. Uninstall the CPU version of PyTorch that was installed with the `openai-whisper` library.
 
