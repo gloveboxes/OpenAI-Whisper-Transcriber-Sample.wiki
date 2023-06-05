@@ -31,9 +31,10 @@ Follow the instructions for your operating system.
    1. Open a terminal window.
    1. Install [Homebrew](https://docs.brew.sh/Installation).
    1. Install FFmpeg. Run
-    ```bash
-    brew install ffmpeg
-    ```
+
+        ```bash
+        brew install ffmpeg
+        ```
 
 ### Install Ubuntu dependencies
 
@@ -41,9 +42,9 @@ Follow the instructions for your operating system.
    1. Open a terminal window.
    2. Install FFmpeg and pip3. Run
 
-    ```bash
-    sudo apt install ffmpeg python3-pip
-    ```
+        ```bash
+        sudo apt install ffmpeg python3-pip
+        ```
 
 ## Run the Whisper Transcriber Server
 
@@ -104,6 +105,7 @@ Follow the instructions for your operating system.
     ```
 
 1. The `Whisper API Key` will be also be displayed. Save the `Whisper API Key` somewhere safe, you'll need the key to configure the Whisper client.
+
     ```text
     Whisper API Key: <key>
     ```
