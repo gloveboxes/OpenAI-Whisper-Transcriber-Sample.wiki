@@ -22,7 +22,7 @@ The recommended configuration for running the OpenAI Whisper sample on Ubuntu is
    3. Test FFmpeg. Run `ffmpeg -version`, the command should return the FFmpeg version.
 3. Install the required Python libraries.
    1. From a terminal window.
-   2. Install the required Python libraries. Run `pip3 install openai-whisper flask requests chardet`
+   2. Install the required Python libraries. Run `pip3 install -r requirements.txt`
 4. Test that CUDA/GPU is available to PyTorch.
    1. From a WSL terminal.
    2. Run the following command, if CUDA is available, the command will return `True`.

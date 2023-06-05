@@ -29,7 +29,7 @@ Ensure the NVidia drivers are up to date. The NVidia drivers are installed in Wi
    3. Test FFmpeg. Run `ffmpeg -version`. The command should return the FFmpeg version.
 3. Install the required Python libraries.
    1. From a WSL terminal.
-   2. Install the required Python libraries. Run `pip3 install openai-whisper flask requests chardet`
+   2. Install the required Python libraries. Run `pip3 install -r requirements.txt`
 4. Test that CUDA/GPU is available to PyTorch.
    1. From a WSL terminal.
    2. Run the following command, if CUDA is available, the command will return `True`.
