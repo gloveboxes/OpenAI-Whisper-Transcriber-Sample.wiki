@@ -20,15 +20,7 @@ The recommended configuration for running the OpenAI Whisper sample on Ubuntu is
    1. Open a terminal window.
    2. Install FFmpeg and pip3. Run `sudo apt install ffmpeg python3-pip`
    3. Test FFmpeg. Run `ffmpeg -version`, the command should return the FFmpeg version.
-3. Install the required Python libraries.
-   1. From a terminal window.
-   2. Install the required Python libraries. Run `pip3 install -r requirements.txt`
-4. Test that CUDA/GPU is available to PyTorch.
-   1. From a WSL terminal.
-   2. Run the following command, if CUDA is available, the command will return `True`.
-    ```bash
-    python3 -c "import torch; print(torch.cuda.is_available())"
-    ```
+
 
 ## Start the Whisper Transcriber Service
 
@@ -41,28 +33,37 @@ The recommended configuration for running the OpenAI Whisper sample on Ubuntu is
    ```bash
     cd OpenAI-Whisper-Transcriber-Sample/server
     ```
-2. Review the following chart is taken from the [OpenAI Whisper Project Description](https://pypi.org/project/openai-whisper/) page and select the model that will fit in the VRAM of your GPU. At the time of writing, Whisper multilingual models include `tiny`, `small`, `medium`, and `large`, and English-only models include `tiny.en`, `small.en`, and `medium.en`.
+1. Install the required Python libraries.
+   1. From a terminal window.
+   2. Install the required Python libraries. Run `pip3 install -r requirements.txt`
+1. Test that CUDA/GPU is available to PyTorch.
+   1. From a WSL terminal.
+   2. Run the following command, if CUDA is available, the command will return `True`.
+    ```bash
+    python3 -c "import torch; print(torch.cuda.is_available())"
+    ```
+1. Review the following chart is taken from the [OpenAI Whisper Project Description](https://pypi.org/project/openai-whisper/) page and select the model that will fit in the VRAM of your GPU. At the time of writing, Whisper multilingual models include `tiny`, `small`, `medium`, and `large`, and English-only models include `tiny.en`, `small.en`, and `medium.en`.
    ![](media/whisper_model_selection.png)
 
-3. Update the `server/config.json` file to set your desired Whisper model. For example, to use the `medium` model, set the `model` property to `medium`.
+1. Update the `server/config.json` file to set your desired Whisper model. For example, to use the `medium` model, set the `model` property to `medium`.
 
     ```json
     { "model": "medium" }
     ```
-4. Start the Whisper Transcriber Service.
+1. Start the Whisper Transcriber Service.
 
     ```bash
     gunicorn --bind 0.0.0.0:5500 wsgi:app
     ```
 
-5. Check the Whisper Transcriber Service starts correctly. You should see output similar to the following.
+1. Check the Whisper Transcriber Service starts correctly. You should see output similar to the following.
 
     ```text
    [2023-06-04 18:53:46.194411] Whisper API Key: 17ce01e9-ac65-49c8-9cc9-18d8deb78197
    [2023-06-04 18:53:50.375244] Model: medium loaded.
    [2023-06-04 18:53:50.375565] Ready to transcribe audio files.
     ```
-6. The `Whisper API Key` will be also be displayed. Save the `Whisper API Key` somewhere safe, you'll need the key to configure the Whisper client.
+1. The `Whisper API Key` will be also be displayed. Save the `Whisper API Key` somewhere safe, you'll need the key to configure the Whisper client.
 
     ```text
     Whisper API Key: <key>
