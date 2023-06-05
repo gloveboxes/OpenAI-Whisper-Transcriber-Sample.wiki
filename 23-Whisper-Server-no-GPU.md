@@ -74,21 +74,22 @@ Follow the instructions for your operating system.
     pip3 install -r requirements.txt
     ```
 
-3. Review the following chart is taken from the [OpenAI Whisper Project Description](https://pypi.org/project/openai-whisper/) page and select the model that will fit in the VRAM of your GPU. At the time of writing, Whisper multilingual models include `tiny`, `small`, `medium`, and `large`, and English-only models include `tiny.en`, `small.en`, and `medium.en`.
+1. Review the following chart is taken from the [OpenAI Whisper Project Description](https://pypi.org/project/openai-whisper/) page and select the model that will fit in the VRAM of your GPU. At the time of writing, Whisper multilingual models include `tiny`, `small`, `medium`, and `large`, and English-only models include `tiny.en`, `small.en`, and `medium.en`.
    ![](media/whisper_model_selection.png)
 
-4. Update the `server/config.json` file to set your desired Whisper model. For example, to use the `medium` model, set the `model` property to `medium`.
+1. Update the `server/config.json` file to set your desired Whisper model. For example, to use the `medium` model, set the `model` property to `medium`.
 
     ```json
     { "model": "medium" }
     ```
 
-5. Start the Whisper Transcriber Service.
+1. Start the Whisper Transcriber Service. The first time you run the service, it'll download the selected model. The download can take a few minutes, so depending on your internet speed, a timeout interval of 300 seconds is recommended.
+
     ```bash
-    gunicorn --bind 0.0.0.0:5500 wsgi:app
+    gunicorn --bind 0.0.0.0:5500 wsgi:app -t 300
     ```
 
-6. Check the Whisper Transcriber Service starts correctly. You should see output similar to the following.
+1. Once the Whisper Transcriber Service starts, you should see output similar to the following.
 
     ```text
     [2023-06-04 18:53:46.194411] Whisper API Key: 17ce01e9-ac65-49c8-9cc9-18d8deb78197
@@ -96,7 +97,13 @@ Follow the instructions for your operating system.
     [2023-06-04 18:53:50.375565] Ready to transcribe audio files.
     ```
 
-7. The `Whisper API Key` will be also be displayed. Save the `Whisper API Key` somewhere safe, you'll need the key to configure the Whisper client.
+1. Now, restart the Whisper Transcriber Service. The service will start much faster as the model is already downloaded without the timeout interval.
+
+    ```bash
+    gunicorn --bind 0.0.0.0:5500 wsgi:app
+    ```
+
+1. The `Whisper API Key` will be also be displayed. Save the `Whisper API Key` somewhere safe, you'll need the key to configure the Whisper client.
     ```text
     Whisper API Key: <key>
     ```
